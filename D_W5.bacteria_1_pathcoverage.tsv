@@ -1,0 +1,111 @@
+# Pathway	D_W5.bacteria_1_Coverage
+UNMAPPED	1.0000000000
+UNINTEGRATED	1.0000000000
+UNINTEGRATED|g__Vibrio.s__Vibrio_splendidus	1.0000000000
+UNINTEGRATED|g__Vibrio.s__Vibrio_tasmaniensis	1.0000000000
+UNINTEGRATED|unclassified	1.0000000000
+PWY0-1296: purine ribonucleosides degradation	0.9833652004
+PWY0-1296: purine ribonucleosides degradation|unclassified	0.8810675083
+PWY0-1296: purine ribonucleosides degradation|g__Vibrio.s__Vibrio_splendidus	0.7697233183
+PWY0-1296: purine ribonucleosides degradation|g__Vibrio.s__Vibrio_tasmaniensis	0.3281264910
+PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing)	0.9976373491
+PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing)|unclassified	0.9943095508
+PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing)|g__Vibrio.s__Vibrio_tasmaniensis	0.5384390080
+PWY-5138: fatty acid &beta;-oxidation IV (unsaturated, even number)	0.8515158637
+PWY-5138: fatty acid &beta;-oxidation IV (unsaturated, even number)|g__Vibrio.s__Vibrio_tasmaniensis	0.9554556253
+PWY-5138: fatty acid &beta;-oxidation IV (unsaturated, even number)|g__Vibrio.s__Vibrio_splendidus	0.1407435892
+NONOXIPENT-PWY: pentose phosphate pathway (non-oxidative branch) I	0.7891874835
+FAO-PWY: fatty acid &beta;-oxidation I (generic)	0.8119307798
+FAO-PWY: fatty acid &beta;-oxidation I (generic)|g__Vibrio.s__Vibrio_tasmaniensis	0.9438590414
+FAO-PWY: fatty acid &beta;-oxidation I (generic)|unclassified	0.4449631231
+FAO-PWY: fatty acid &beta;-oxidation I (generic)|g__Vibrio.s__Vibrio_splendidus	0.1219205575
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II	0.8849782673
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_tasmaniensis	0.3320162604
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_splendidus	0.6136897115
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II	0.8849782673
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_tasmaniensis	0.3320162604
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_splendidus	0.6136897115
+HEMESYN2-PWY: heme b biosynthesis II (oxygen-independent)	0.7954677589
+HEMESYN2-PWY: heme b biosynthesis II (oxygen-independent)|unclassified	0.8892497246
+PWY-7228: superpathway of guanosine nucleotides de novo biosynthesis I	0.6748713179
+PWY-8187: L-arginine degradation XIII (reductive Stickland reaction)	0.6499434244
+PWY-8187: L-arginine degradation XIII (reductive Stickland reaction)|unclassified	0.5519732133
+VALSYN-PWY: L-valine biosynthesis	0.5132598894
+VALSYN-PWY: L-valine biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0.3570277667
+VALSYN-PWY: L-valine biosynthesis|g__Vibrio.s__Vibrio_splendidus	0.1701626191
+PWY-3781: aerobic respiration I (cytochrome c)	0.5761381217
+PWY-3781: aerobic respiration I (cytochrome c)|unclassified	0.7348000806
+PWY-6906: chitin derivatives degradation	0.5004184491
+PWY-6906: chitin derivatives degradation|unclassified	0.6744062270
+ILEUSYN-PWY: L-isoleucine biosynthesis I (from threonine)	0.4618696188
+PWY-7221: guanosine ribonucleotides de novo biosynthesis	0.5995180666
+PWY-6125: superpathway of guanosine nucleotides de novo biosynthesis II	0.5210535570
+ARGSYN-PWY: L-arginine biosynthesis I (via L-ornithine)	0.4628825695
+ARGSYN-PWY: L-arginine biosynthesis I (via L-ornithine)|unclassified	0.5489542379
+PWY-7400: L-arginine biosynthesis IV (archaebacteria)	0.4412442435
+PWY-7400: L-arginine biosynthesis IV (archaebacteria)|unclassified	0.5340261255
+PWY-5695: inosine 5'-phosphate degradation	0.4410894999
+PWY-5695: inosine 5'-phosphate degradation|g__Vibrio.s__Vibrio_splendidus	0.8570717891
+PWY-5695: inosine 5'-phosphate degradation|g__Vibrio.s__Vibrio_tasmaniensis	0.0895088339
+P101-PWY: ectoine biosynthesis	0.3071968278
+PWY0-1298: superpathway of pyrimidine deoxyribonucleosides degradation	0.4712052272
+HISTSYN-PWY: L-histidine biosynthesis	0.5166436902
+HISTSYN-PWY: L-histidine biosynthesis|unclassified	0.4709054618
+PWY-7238: sucrose biosynthesis II	0.4580072985
+PWY-5103: L-isoleucine biosynthesis III	0.4037376270
+SER-GLYSYN-PWY: superpathway of L-serine and glycine biosynthesis I	0.4700330178
+ARGSYNBSUB-PWY: L-arginine biosynthesis II (acetyl cycle)	0.3730516574
+ARGSYNBSUB-PWY: L-arginine biosynthesis II (acetyl cycle)|unclassified	0.4407403783
+PWY-5136: fatty acid &beta;-oxidation II (plant peroxisome)	0.2865878888
+PWY-5136: fatty acid &beta;-oxidation II (plant peroxisome)|unclassified	0.4015630191
+THRESYN-PWY: superpathway of L-threonine biosynthesis	0.3380248982
+THRESYN-PWY: superpathway of L-threonine biosynthesis|unclassified	0.5267222378
+PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II	0.4867399173
+PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis	0.4867399173
+GLUTORN-PWY: L-ornithine biosynthesis I	0.3636109990
+GLUTORN-PWY: L-ornithine biosynthesis I|unclassified	0.5364000373
+PWY-6703: preQ0 biosynthesis	0.4568395526
+PWY-7197: pyrimidine deoxyribonucleotide phosphorylation	0.3744510653
+PWY-7197: pyrimidine deoxyribonucleotide phosphorylation|g__Vibrio.s__Vibrio_tasmaniensis	0.5257115054
+PWY-7197: pyrimidine deoxyribonucleotide phosphorylation|g__Vibrio.s__Vibrio_splendidus	0.4833751144
+PWY-6151: S-adenosyl-L-methionine salvage I	0.3818445325
+PWY-6151: S-adenosyl-L-methionine salvage I|unclassified	0.5138654414
+PWY-7111: pyruvate fermentation to isobutanol (engineered)	0.3306893420
+PWY0-1061: superpathway of L-alanine biosynthesis	0.3707740143
+PWY-6969: TCA cycle V (2-oxoglutarate synthase)	0.3106192023
+PWY-6121: 5-aminoimidazole ribonucleotide biosynthesis I	0.4405222949
+PWY-5154: L-arginine biosynthesis III (via N-acetyl-L-citrulline)	0.3198675317
+PWY-5154: L-arginine biosynthesis III (via N-acetyl-L-citrulline)|unclassified	0.3933628664
+PWY-5941: glycogen degradation II	0.3591972386
+SO4ASSIM-PWY: assimilatory sulfate reduction I	0.2959803632
+SO4ASSIM-PWY: assimilatory sulfate reduction I|unclassified	0.4368927069
+GLYOXYLATE-BYPASS: glyoxylate cycle	0.3404097385
+PWY-6609: adenine and adenosine salvage III	0.1463064808
+PWY-6609: adenine and adenosine salvage III|unclassified	0.2996992775
+FERMENTATION-PWY: mixed acid fermentation	0.3413357318
+PWY-5913: partial TCA cycle (obligate autotrophs)	0.2710550956
+PWY-5913: partial TCA cycle (obligate autotrophs)|unclassified	0.4508651390
+PWY-6385: peptidoglycan biosynthesis III (mycobacteria)	0.1963032657
+COA-PWY: coenzyme A biosynthesis I (prokaryotic)	0.3111124760
+COA-PWY: coenzyme A biosynthesis I (prokaryotic)|unclassified	0.4840020080
+PWY-6892: thiazole component of thiamine diphosphate biosynthesis I	0.2423690239
+PANTO-PWY: phosphopantothenate biosynthesis I	0.1841373163
+PANTO-PWY: phosphopantothenate biosynthesis I|unclassified	0.3505423574
+PEPTIDOGLYCANSYN-PWY: peptidoglycan biosynthesis I (meso-diaminopimelate containing)	0.1859902169
+PWY4FS-7: phosphatidylglycerol biosynthesis I (plastidic)	0.1742306595
+PWY4FS-7: phosphatidylglycerol biosynthesis I (plastidic)|unclassified	0.2930760280
+PWY4FS-8: phosphatidylglycerol biosynthesis II (non-plastidic)	0.1742306595
+PWY4FS-8: phosphatidylglycerol biosynthesis II (non-plastidic)|unclassified	0.2930760280
+PHOSLIPSYN-PWY: superpathway of phospholipid biosynthesis I (bacteria)	0.1577517452
+PWY-6387: UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)	0.1667740350
+PWY1ZNC-1: assimilatory sulfate reduction IV	0.1921308560
+PWY1ZNC-1: assimilatory sulfate reduction IV|unclassified	0.3261133172
+PWY66-389: phytol degradation	0.1964152728
+PWY-1269: CMP-3-deoxy-D-manno-octulosonate biosynthesis	0.1966109361
+HISDEG-PWY: L-histidine degradation I	0.1305848358
+HISDEG-PWY: L-histidine degradation I|unclassified	0.2712015435
+PWY0-1319: CDP-diacylglycerol biosynthesis II	0.1304606114
+PWY0-1319: CDP-diacylglycerol biosynthesis II|unclassified	0.2283112784
+PWY-5667: CDP-diacylglycerol biosynthesis I	0.1304606114
+PWY-5667: CDP-diacylglycerol biosynthesis I|unclassified	0.2283112784
+UDPNAGSYN-PWY: UDP-N-acetyl-D-glucosamine biosynthesis I	0.1301375474

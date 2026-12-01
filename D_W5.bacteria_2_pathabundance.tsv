@@ -1,0 +1,99 @@
+# Pathway	D_W5.bacteria_2_Abundance
+UNMAPPED	33272.0314054043
+UNINTEGRATED	12665.6102420423
+UNINTEGRATED|unclassified	6401.1731679887
+UNINTEGRATED|g__Vibrio.s__Vibrio_tasmaniensis	5373.4745374455
+UNINTEGRATED|g__Vibrio.s__Vibrio_splendidus	1486.0400726897
+NONOXIPENT-PWY: pentose phosphate pathway (non-oxidative branch) I	24.9090574474
+NONOXIPENT-PWY: pentose phosphate pathway (non-oxidative branch) I|g__Vibrio.s__Vibrio_tasmaniensis	13.0954329678
+NONOXIPENT-PWY: pentose phosphate pathway (non-oxidative branch) I|g__Vibrio.s__Vibrio_splendidus	4.0892579816
+PWY-5138: fatty acid &beta;-oxidation IV (unsaturated, even number)	19.6985666074
+PWY-5138: fatty acid &beta;-oxidation IV (unsaturated, even number)|g__Vibrio.s__Vibrio_tasmaniensis	12.8312532479
+PWY-5138: fatty acid &beta;-oxidation IV (unsaturated, even number)|g__Vibrio.s__Vibrio_splendidus	2.9442223008
+PWY-6609: adenine and adenosine salvage III	18.4485777803
+PWY-6609: adenine and adenosine salvage III|unclassified	12.9793423659
+FAO-PWY: fatty acid &beta;-oxidation I (generic)	17.9044351980
+FAO-PWY: fatty acid &beta;-oxidation I (generic)|g__Vibrio.s__Vibrio_tasmaniensis	12.2256259565
+FAO-PWY: fatty acid &beta;-oxidation I (generic)|g__Vibrio.s__Vibrio_splendidus	2.6536778269
+PWY0-1296: purine ribonucleosides degradation	16.8148710384
+PWY0-1296: purine ribonucleosides degradation|unclassified	15.8146304198
+PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing)	15.8066748269
+PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing)|unclassified	12.3255335064
+PWY-5695: inosine 5'-phosphate degradation	15.5078134778
+PWY-7221: guanosine ribonucleotides de novo biosynthesis	14.8433779171
+PWY-7221: guanosine ribonucleotides de novo biosynthesis|unclassified	12.7722989110
+PWY-7228: superpathway of guanosine nucleotides de novo biosynthesis I	14.6874835356
+PWY-7977: L-methionine biosynthesis IV	13.0689332525
+PWY-7977: L-methionine biosynthesis IV|unclassified	12.8784517415
+PWY-8187: L-arginine degradation XIII (reductive Stickland reaction)	12.5678168019
+PWY-8187: L-arginine degradation XIII (reductive Stickland reaction)|unclassified	9.5331022464
+CALVIN-PWY: Calvin-Benson-Bassham cycle	12.5018314689
+PWY-7663: gondoate biosynthesis (anaerobic)	12.2429552598
+PWY-7663: gondoate biosynthesis (anaerobic)|unclassified	6.2950608185
+VALSYN-PWY: L-valine biosynthesis	12.0023384091
+VALSYN-PWY: L-valine biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	7.0820650545
+GLYOXYLATE-BYPASS: glyoxylate cycle	11.7598090824
+ILEUSYN-PWY: L-isoleucine biosynthesis I (from threonine)	11.6077032521
+ILEUSYN-PWY: L-isoleucine biosynthesis I (from threonine)|g__Vibrio.s__Vibrio_tasmaniensis	3.2908078370
+PWY-1269: CMP-3-deoxy-D-manno-octulosonate biosynthesis	11.3026186230
+PWY-1269: CMP-3-deoxy-D-manno-octulosonate biosynthesis|unclassified	7.9877873725
+PWY-6125: superpathway of guanosine nucleotides de novo biosynthesis II	11.1719674942
+PWY-7229: superpathway of adenosine nucleotides de novo biosynthesis I	11.1198457801
+PWY-5103: L-isoleucine biosynthesis III	10.8285672151
+PWY-5103: L-isoleucine biosynthesis III|g__Vibrio.s__Vibrio_tasmaniensis	2.4563904577
+ARGSYN-PWY: L-arginine biosynthesis I (via L-ornithine)	10.6994928542
+ARGSYN-PWY: L-arginine biosynthesis I (via L-ornithine)|unclassified	9.5332543008
+GLUTORN-PWY: L-ornithine biosynthesis I	10.6425812036
+GLUTORN-PWY: L-ornithine biosynthesis I|unclassified	9.2938292338
+PWY0-1297: superpathway of purine deoxyribonucleosides degradation	10.2162827557
+PWY-6126: superpathway of adenosine nucleotides de novo biosynthesis II	10.1155426184
+THRESYN-PWY: superpathway of L-threonine biosynthesis	10.1144647246
+THRESYN-PWY: superpathway of L-threonine biosynthesis|unclassified	8.0917949646
+PWY-6123: inosine-5'-phosphate biosynthesis I	9.8736415212
+PWY-7238: sucrose biosynthesis II	9.8453706755
+PWY0-1298: superpathway of pyrimidine deoxyribonucleosides degradation	9.6925255918
+PWY-7197: pyrimidine deoxyribonucleotide phosphorylation	9.5693779904
+PWY-7197: pyrimidine deoxyribonucleotide phosphorylation|g__Vibrio.s__Vibrio_tasmaniensis	6.6844919786
+PWY-7197: pyrimidine deoxyribonucleotide phosphorylation|g__Vibrio.s__Vibrio_splendidus	2.5974025974
+PWY-3841: folate transformations II (plants)	9.4011116907
+PWY-3841: folate transformations II (plants)|unclassified	8.5085531711
+PWY-6163: chorismate biosynthesis from 3-dehydroquinate	9.1811925513
+HISDEG-PWY: L-histidine degradation I	8.9744498069
+HISDEG-PWY: L-histidine degradation I|unclassified	8.9744498069
+ARO-PWY: chorismate biosynthesis I	8.9680089296
+HEMESYN2-PWY: heme b biosynthesis II (oxygen-independent)	8.9157050815
+HEMESYN2-PWY: heme b biosynthesis II (oxygen-independent)|unclassified	6.4011444752
+SER-GLYSYN-PWY: superpathway of L-serine and glycine biosynthesis I	8.6819176691
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II	8.5100634878
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_tasmaniensis	7.2662683675
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_splendidus	1.2396694215
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II	8.5100634878
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_tasmaniensis	7.2662683675
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_splendidus	1.2396694215
+PWY-5941: glycogen degradation II	8.1202432855
+PWY-5686: UMP biosynthesis I	8.0703922903
+1CMET2-PWY: folate transformations III (E. coli)	7.9287807841
+1CMET2-PWY: folate transformations III (E. coli)|unclassified	7.5928994764
+PWY-I9: L-cysteine biosynthesis VI (from L-methionine)	7.9250753455
+PWY-7111: pyruvate fermentation to isobutanol (engineered)	7.9081904616
+PWY-7111: pyruvate fermentation to isobutanol (engineered)|g__Vibrio.s__Vibrio_tasmaniensis	6.2476023913
+PWY-6892: thiazole component of thiamine diphosphate biosynthesis I	7.8047334368
+PWY-6151: S-adenosyl-L-methionine salvage I	7.7986569536
+HEME-BIOSYNTHESIS-II: heme b biosynthesis I (aerobic)	7.3182739052
+HEME-BIOSYNTHESIS-II-1: heme b biosynthesis V (aerobic)	7.3182739052
+COA-PWY: coenzyme A biosynthesis I (prokaryotic)	7.2801739801
+COA-PWY: coenzyme A biosynthesis I (prokaryotic)|unclassified	5.5469289751
+PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II	7.0945000250
+PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis	7.0945000250
+PWY0-1061: superpathway of L-alanine biosynthesis	6.3542042605
+PWY0-862: (5Z)-dodecenoate biosynthesis I	6.2758374026
+PWY0-862: (5Z)-dodecenoate biosynthesis I|unclassified	5.2908557458
+PANTO-PWY: phosphopantothenate biosynthesis I	6.2679342366
+PANTO-PWY: phosphopantothenate biosynthesis I|unclassified	6.2679342366
+GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)	6.2108422170
+PWY-6700: queuosine biosynthesis I (de novo)	6.1240618595
+PANTOSYN-PWY: superpathway of coenzyme A biosynthesis I (bacteria)	5.9344758602
+PWY66-429: fatty acid biosynthesis initiation (mitochondria)	5.8488837960
+PWY66-429: fatty acid biosynthesis initiation (mitochondria)|unclassified	5.8488837960
+PWY-7851: coenzyme A biosynthesis II (eukaryotic)	5.7694476454
+COA-PWY-1: superpathway of coenzyme A biosynthesis III (mammals)	5.7612498831

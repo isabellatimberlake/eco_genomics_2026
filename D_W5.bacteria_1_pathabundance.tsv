@@ -1,0 +1,111 @@
+# Pathway	D_W5.bacteria_1_Abundance
+UNMAPPED	34201.1362781079
+UNINTEGRATED	12125.3758506273
+UNINTEGRATED|unclassified	6607.1877340151
+UNINTEGRATED|g__Vibrio.s__Vibrio_tasmaniensis	5394.6862294166
+UNINTEGRATED|g__Vibrio.s__Vibrio_splendidus	2389.9608919702
+PWY0-1296: purine ribonucleosides degradation	28.6724524411
+PWY0-1296: purine ribonucleosides degradation|unclassified	12.9886600850
+PWY0-1296: purine ribonucleosides degradation|g__Vibrio.s__Vibrio_splendidus	6.7509796534
+PWY0-1296: purine ribonucleosides degradation|g__Vibrio.s__Vibrio_tasmaniensis	3.8639876352
+PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing)	27.3664411590
+PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing)|unclassified	21.9216805111
+PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing)|g__Vibrio.s__Vibrio_tasmaniensis	5.4282267793
+PWY-5138: fatty acid &beta;-oxidation IV (unsaturated, even number)	18.4875808090
+PWY-5138: fatty acid &beta;-oxidation IV (unsaturated, even number)|g__Vibrio.s__Vibrio_tasmaniensis	14.0899969826
+PWY-5138: fatty acid &beta;-oxidation IV (unsaturated, even number)|g__Vibrio.s__Vibrio_splendidus	0.9814074336
+NONOXIPENT-PWY: pentose phosphate pathway (non-oxidative branch) I	17.8646318717
+FAO-PWY: fatty acid &beta;-oxidation I (generic)	16.8410459936
+FAO-PWY: fatty acid &beta;-oxidation I (generic)|g__Vibrio.s__Vibrio_tasmaniensis	13.3363740591
+FAO-PWY: fatty acid &beta;-oxidation I (generic)|unclassified	6.7552037989
+FAO-PWY: fatty acid &beta;-oxidation I (generic)|g__Vibrio.s__Vibrio_splendidus	0.8845592756
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II	15.0912378760
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_tasmaniensis	4.2550317439
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_splendidus	3.3492822967
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II	15.0912378760
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_tasmaniensis	4.2550317439
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_splendidus	3.3492822967
+HEMESYN2-PWY: heme b biosynthesis II (oxygen-independent)	14.3992909466
+HEMESYN2-PWY: heme b biosynthesis II (oxygen-independent)|unclassified	14.3992909466
+PWY-7228: superpathway of guanosine nucleotides de novo biosynthesis I	11.6369495345
+PWY-8187: L-arginine degradation XIII (reductive Stickland reaction)	11.0974628565
+PWY-8187: L-arginine degradation XIII (reductive Stickland reaction)|unclassified	7.6751485899
+VALSYN-PWY: L-valine biosynthesis	10.7963897825
+VALSYN-PWY: L-valine biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	4.0842125735
+VALSYN-PWY: L-valine biosynthesis|g__Vibrio.s__Vibrio_splendidus	1.1465972338
+PWY-3781: aerobic respiration I (cytochrome c)	10.4720234575
+PWY-3781: aerobic respiration I (cytochrome c)|unclassified	10.4720234575
+PWY-6906: chitin derivatives degradation	10.3894601690
+PWY-6906: chitin derivatives degradation|unclassified	10.3894601690
+ILEUSYN-PWY: L-isoleucine biosynthesis I (from threonine)	10.3162805739
+PWY-7221: guanosine ribonucleotides de novo biosynthesis	10.3010961581
+PWY-6125: superpathway of guanosine nucleotides de novo biosynthesis II	10.1092273250
+ARGSYN-PWY: L-arginine biosynthesis I (via L-ornithine)	10.0163883479
+ARGSYN-PWY: L-arginine biosynthesis I (via L-ornithine)|unclassified	8.1057243895
+PWY-7400: L-arginine biosynthesis IV (archaebacteria)	9.8616562584
+PWY-7400: L-arginine biosynthesis IV (archaebacteria)|unclassified	8.0298587476
+PWY-5695: inosine 5'-phosphate degradation	9.8214317362
+PWY-5695: inosine 5'-phosphate degradation|g__Vibrio.s__Vibrio_splendidus	6.5133903232
+PWY-5695: inosine 5'-phosphate degradation|g__Vibrio.s__Vibrio_tasmaniensis	2.2606452867
+P101-PWY: ectoine biosynthesis	9.6916621056
+PWY0-1298: superpathway of pyrimidine deoxyribonucleosides degradation	9.5564819738
+HISTSYN-PWY: L-histidine biosynthesis	9.4323536177
+HISTSYN-PWY: L-histidine biosynthesis|unclassified	7.8875798251
+PWY-7238: sucrose biosynthesis II	9.3023329532
+PWY-5103: L-isoleucine biosynthesis III	9.2311259651
+SER-GLYSYN-PWY: superpathway of L-serine and glycine biosynthesis I	9.0767887035
+ARGSYNBSUB-PWY: L-arginine biosynthesis II (acetyl cycle)	9.0688570139
+ARGSYNBSUB-PWY: L-arginine biosynthesis II (acetyl cycle)|unclassified	7.0731964714
+PWY-5136: fatty acid &beta;-oxidation II (plant peroxisome)	8.9406469297
+PWY-5136: fatty acid &beta;-oxidation II (plant peroxisome)|unclassified	6.3534997737
+THRESYN-PWY: superpathway of L-threonine biosynthesis	8.7425544462
+THRESYN-PWY: superpathway of L-threonine biosynthesis|unclassified	8.6416735706
+PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II	8.6976384456
+PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis	8.6976384456
+GLUTORN-PWY: L-ornithine biosynthesis I	8.6549426807
+GLUTORN-PWY: L-ornithine biosynthesis I|unclassified	8.0490413036
+PWY-6703: preQ0 biosynthesis	8.6312746397
+PWY-7197: pyrimidine deoxyribonucleotide phosphorylation	8.5898353615
+PWY-7197: pyrimidine deoxyribonucleotide phosphorylation|g__Vibrio.s__Vibrio_tasmaniensis	5.9288537549
+PWY-7197: pyrimidine deoxyribonucleotide phosphorylation|g__Vibrio.s__Vibrio_splendidus	2.5974025974
+PWY-6151: S-adenosyl-L-methionine salvage I	8.5435857421
+PWY-6151: S-adenosyl-L-methionine salvage I|unclassified	7.4350790004
+PWY-7111: pyruvate fermentation to isobutanol (engineered)	8.4975728657
+PWY0-1061: superpathway of L-alanine biosynthesis	8.4670842456
+PWY-6969: TCA cycle V (2-oxoglutarate synthase)	8.4142826206
+PWY-6121: 5-aminoimidazole ribonucleotide biosynthesis I	8.2647504490
+PWY-5154: L-arginine biosynthesis III (via N-acetyl-L-citrulline)	8.1050694697
+PWY-5154: L-arginine biosynthesis III (via N-acetyl-L-citrulline)|unclassified	6.7832268321
+PWY-5941: glycogen degradation II	8.0613032642
+SO4ASSIM-PWY: assimilatory sulfate reduction I	8.0257916721
+SO4ASSIM-PWY: assimilatory sulfate reduction I|unclassified	7.0195556843
+GLYOXYLATE-BYPASS: glyoxylate cycle	7.7787068502
+PWY-6609: adenine and adenosine salvage III	7.5807164433
+PWY-6609: adenine and adenosine salvage III|unclassified	6.5268310200
+FERMENTATION-PWY: mixed acid fermentation	7.4367594995
+PWY-5913: partial TCA cycle (obligate autotrophs)	7.1029254516
+PWY-5913: partial TCA cycle (obligate autotrophs)|unclassified	7.1029254516
+PWY-6385: peptidoglycan biosynthesis III (mycobacteria)	7.0617483510
+COA-PWY: coenzyme A biosynthesis I (prokaryotic)	6.9289440557
+COA-PWY: coenzyme A biosynthesis I (prokaryotic)|unclassified	6.9289440557
+PWY-6892: thiazole component of thiamine diphosphate biosynthesis I	6.8849863226
+PANTO-PWY: phosphopantothenate biosynthesis I	6.6022516633
+PANTO-PWY: phosphopantothenate biosynthesis I|unclassified	6.6022516633
+PEPTIDOGLYCANSYN-PWY: peptidoglycan biosynthesis I (meso-diaminopimelate containing)	6.4981237291
+PWY4FS-7: phosphatidylglycerol biosynthesis I (plastidic)	6.4791808801
+PWY4FS-7: phosphatidylglycerol biosynthesis I (plastidic)|unclassified	5.6354222278
+PWY4FS-8: phosphatidylglycerol biosynthesis II (non-plastidic)	6.4791808801
+PWY4FS-8: phosphatidylglycerol biosynthesis II (non-plastidic)|unclassified	5.6354222278
+PHOSLIPSYN-PWY: superpathway of phospholipid biosynthesis I (bacteria)	6.3127886961
+PWY-6387: UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)	6.2946616859
+PWY1ZNC-1: assimilatory sulfate reduction IV	6.2364134928
+PWY1ZNC-1: assimilatory sulfate reduction IV|unclassified	5.6113752964
+PWY66-389: phytol degradation	6.0032621562
+PWY-1269: CMP-3-deoxy-D-manno-octulosonate biosynthesis	5.7306604825
+HISDEG-PWY: L-histidine degradation I	5.5015213322
+HISDEG-PWY: L-histidine degradation I|unclassified	5.5015213322
+PWY0-1319: CDP-diacylglycerol biosynthesis II	5.4130525005
+PWY0-1319: CDP-diacylglycerol biosynthesis II|unclassified	4.6771493175
+PWY-5667: CDP-diacylglycerol biosynthesis I	5.4130525005
+PWY-5667: CDP-diacylglycerol biosynthesis I|unclassified	4.6771493175
+UDPNAGSYN-PWY: UDP-N-acetyl-D-glucosamine biosynthesis I	5.3584485241
