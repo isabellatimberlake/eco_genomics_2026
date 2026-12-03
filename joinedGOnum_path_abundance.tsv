@@ -1,0 +1,895 @@
+# Pathway	D_W1.bacteria_1_Abundance	D_W1.bacteria_2_Abundance	D_W2.bacteria_1_Abundance	D_W2.bacteria_2_Abundance	D_W3.bacteria_1_Abundance	D_W3.bacteria_2_Abundance	D_W4.bacteria_1_Abundance	D_W4.bacteria_2_Abundance	D_W5.bacteria_1_Abundance	D_W5.bacteria_2_Abundance
+UNMAPPED	0.0000000000	0.0000000000	0.0000000000	0.0000000000	644595.9757679349	622155.1232423662	838249.5398442317	826067.6986223614	34201.1362781079	33272.0314054043
+UNINTEGRATED	0.0000000000	0.0000000000	0.0000000000	0.0000000000	259751.2701502316	249789.7514884844	360431.3104340170	355849.1080931542	12125.3758506273	12665.6102420423
+UNINTEGRATED|g__Aliivibrio.s__Aliivibrio_sifiae	0	0	0	0	2585.6074654017	3476.3293966557	0	0	0	0
+UNINTEGRATED|g__Photobacterium.s__Photobacterium_sanguinicancri	0	0	0	0	422.5572642192	189.3475216542	0	677.2201425406	0	0
+UNINTEGRATED|g__Shewanella.s__Shewanella_colwelliana	0	0	0	0	0	0	4301.0276459432	3497.3680765701	0	0
+UNINTEGRATED|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	5752.7878929564	5595.5282398767	6447.7948932766	5860.3506398823	0	0
+UNINTEGRATED|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	12325.8602116269	6973.8649126774	17194.2065172391	18174.5922499581	2389.9608919702	1486.0400726897
+UNINTEGRATED|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	19875.6146004616	19031.3978102092	42775.5160900245	42138.0995206909	5394.6862294166	5373.4745374455
+UNINTEGRATED|unclassified	0	0	0	0	194578.4066897926	186825.4076203786	242544.9803572450	242367.9897571135	6607.1877340151	6401.1731679887
+1CMET2-PWY: folate transformations III (E. coli)	0	0	0	0	192.3422156307	199.7729894269	258.1211435306	267.3291513746	0	7.9287807841
+1CMET2-PWY: folate transformations III (E. coli)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	3.6186226508	0	0	0	0
+1CMET2-PWY: folate transformations III (E. coli)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	3.2570444995	3.2157110247	5.4216649218	3.7682705916	0	0
+1CMET2-PWY: folate transformations III (E. coli)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	9.7500651133	9.5236113573	24.7482850624	22.7081117245	0	0
+1CMET2-PWY: folate transformations III (E. coli)|unclassified	0	0	0	0	81.1809883061	105.3681313969	126.9308412007	146.9209574814	0	7.5928994764
+ARG+POLYAMINE-SYN: superpathway of arginine and polyamine biosynthesis	0	0	0	0	31.1711210941	27.2195753834	0	0	0	0
+ARGININE-SYN4-PWY: L-ornithine biosynthesis II	0	0	0	0	68.1514113313	62.2268017119	156.5153167672	132.1875483839	0	0
+ARGININE-SYN4-PWY: L-ornithine biosynthesis II|unclassified	0	0	0	0	43.3696355398	42.2159688716	113.3591983169	81.3982593363	0	0
+ARGSYN-PWY: L-arginine biosynthesis I (via L-ornithine)	0	0	0	0	148.5089847867	149.3568625151	269.4268770640	260.4992258800	10.0163883479	10.6994928542
+ARGSYN-PWY: L-arginine biosynthesis I (via L-ornithine)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.8401298529	4.3919956368	9.1504930401	0	0	0
+ARGSYN-PWY: L-arginine biosynthesis I (via L-ornithine)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	6.7219106129	8.2436672631	14.3565371004	16.6221369847	0	0
+ARGSYN-PWY: L-arginine biosynthesis I (via L-ornithine)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	18.1929054544	19.4059930671	33.5136990301	30.7367850874	0	0
+ARGSYN-PWY: L-arginine biosynthesis I (via L-ornithine)|unclassified	0	0	0	0	104.1966141423	111.1736323532	174.6390414941	167.6975793404	8.1057243895	9.5332543008
+ARGSYNBSUB-PWY: L-arginine biosynthesis II (acetyl cycle)	0	0	0	0	145.3512129162	132.4056664486	245.1994710655	239.2418707770	9.0688570139	0
+ARGSYNBSUB-PWY: L-arginine biosynthesis II (acetyl cycle)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	3.4403790509	7.3121796409	0	0	0
+ARGSYNBSUB-PWY: L-arginine biosynthesis II (acetyl cycle)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	5.5272141510	2.8557775970	0	11.8450505479	0	0
+ARGSYNBSUB-PWY: L-arginine biosynthesis II (acetyl cycle)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	17.7959598447	17.3075460518	33.4231197707	31.0399552668	0	0
+ARGSYNBSUB-PWY: L-arginine biosynthesis II (acetyl cycle)|unclassified	0	0	0	0	99.2789289650	92.6409582175	160.3167220677	165.6212494171	7.0731964714	0
+ARO-PWY: chorismate biosynthesis I	0	0	0	0	98.6359598322	99.2740077441	173.7331535381	171.7660321241	0	8.9680089296
+ARO-PWY: chorismate biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	4.7938738028	4.7441009292	0	4.1822486239	0	0
+ARO-PWY: chorismate biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	4.8234088236	4.2812172623	7.1967879156	6.0507804818	0	0
+ARO-PWY: chorismate biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	16.2331338916	15.9235263833	41.3389903639	37.3290843223	0	0
+ARO-PWY: chorismate biosynthesis I|unclassified	0	0	0	0	66.3839525457	64.9894826617	96.3651088837	95.1410126556	0	0
+ASPASN-PWY: superpathway of L-aspartate and L-asparagine biosynthesis	0	0	0	0	137.8338400566	90.6569397730	174.9641328784	190.5168837248	0	0
+ASPASN-PWY: superpathway of L-aspartate and L-asparagine biosynthesis|unclassified	0	0	0	0	115.5602692833	58.7841946518	167.5663300006	182.1244044990	0	0
+AST-PWY: L-arginine degradation II (AST pathway)	0	0	0	0	0	14.7151071323	8.6888202013	0	0	0
+AST-PWY: L-arginine degradation II (AST pathway)|unclassified	0	0	0	0	0	0	7.9898212174	0	0	0
+BIOTIN-BIOSYNTHESIS-PWY: biotin biosynthesis I	0	0	0	0	94.3948655440	112.6938568334	165.9657482164	164.7997025537	0	0
+BIOTIN-BIOSYNTHESIS-PWY: biotin biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.1427047224	0	3.2144296181	0	0	0
+BIOTIN-BIOSYNTHESIS-PWY: biotin biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	8.2709334066	0	7.9146551063	6.8468193316	0	0
+BIOTIN-BIOSYNTHESIS-PWY: biotin biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	15.1124053339	13.0819111626	35.1984619319	30.4177249576	0	0
+BIOTIN-BIOSYNTHESIS-PWY: biotin biosynthesis I|unclassified	0	0	0	0	43.8970281522	69.8885503216	84.0698525818	104.3358271741	0	0
+BRANCHED-CHAIN-AA-SYN-PWY: superpathway of branched chain amino acid biosynthesis	0	0	0	0	305.7126338201	316.7734664189	337.7795847319	349.0133031396	0	0
+BRANCHED-CHAIN-AA-SYN-PWY: superpathway of branched chain amino acid biosynthesis|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	6.1237174145	8.5347488452	10.5447537230	6.3385266268	0	0
+BRANCHED-CHAIN-AA-SYN-PWY: superpathway of branched chain amino acid biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	12.3195392534	6.5006692427	15.0796666160	13.2628194341	0	0
+BRANCHED-CHAIN-AA-SYN-PWY: superpathway of branched chain amino acid biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	12.3098642210	10.8685180411	33.1726117646	30.8955924748	0	0
+BRANCHED-CHAIN-AA-SYN-PWY: superpathway of branched chain amino acid biosynthesis|unclassified	0	0	0	0	251.9014425286	266.4415341409	241.0484432970	270.5154663394	0	0
+CALVIN-PWY: Calvin-Benson-Bassham cycle	0	0	0	0	487.7151054373	447.6022720730	696.0274365700	684.5360750762	0	12.5018314689
+CALVIN-PWY: Calvin-Benson-Bassham cycle|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	4.4111898182	6.3782127416	17.0456927770	16.4172630744	0	0
+CALVIN-PWY: Calvin-Benson-Bassham cycle|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	11.1066908959	5.9771922657	16.1816945033	13.1833766536	0	0
+CALVIN-PWY: Calvin-Benson-Bassham cycle|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	22.8412717588	22.6135361882	54.8344055495	47.8753564064	0	0
+CALVIN-PWY: Calvin-Benson-Bassham cycle|unclassified	0	0	0	0	240.3544804502	232.2817924841	347.8974770044	298.6038588513	0	0
+CITRULBIO-PWY: L-citrulline biosynthesis	0	0	0	0	172.0195367637	161.6285406163	327.2254245443	297.3659854006	0	0
+CITRULBIO-PWY: L-citrulline biosynthesis|unclassified	0	0	0	0	109.7453266526	102.8944150550	248.6184667918	202.7006013746	0	0
+COA-PWY-1: superpathway of coenzyme A biosynthesis III (mammals)	0	0	0	0	60.7996629288	67.8098753616	117.4571957069	121.8495287595	0	5.7612498831
+COA-PWY-1: superpathway of coenzyme A biosynthesis III (mammals)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	17.4119892695	13.7207473361	23.1203162488	17.1811720160	0	0
+COA-PWY-1: superpathway of coenzyme A biosynthesis III (mammals)|unclassified	0	0	0	0	34.8892605672	33.5356869816	69.9358309959	72.6492083070	0	0
+COA-PWY: coenzyme A biosynthesis I (prokaryotic)	0	0	0	0	67.3939845846	68.2863294722	170.4439571376	185.4631883596	6.9289440557	7.2801739801
+COA-PWY: coenzyme A biosynthesis I (prokaryotic)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	8.7425324202	8.6645205933	2.1361815754	1.1647093080	0	0
+COA-PWY: coenzyme A biosynthesis I (prokaryotic)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	1.6732667745	1.1647093080	1.1647093080	0	0
+COA-PWY: coenzyme A biosynthesis I (prokaryotic)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	16.7666820030	15.1030706931	48.5385339515	54.3702969081	0	0
+COA-PWY: coenzyme A biosynthesis I (prokaryotic)|unclassified	0	0	0	0	39.8970629502	41.7737952167	113.8088774001	126.2847444502	6.9289440557	5.5469289751
+COBALSYN-PWY: superpathway of adenosylcobalamin salvage from cobinamide I	0	0	0	0	20.5145599914	28.8843092510	60.7037050704	63.0446282356	0	0
+COBALSYN-PWY: superpathway of adenosylcobalamin salvage from cobinamide I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	0	12.4513238583	15.3563963657	17.1401246021	0	0
+COBALSYN-PWY: superpathway of adenosylcobalamin salvage from cobinamide I|unclassified	0	0	0	0	0	0	37.6858836299	32.2755185973	0	0
+COLANSYN-PWY: colanic acid building blocks biosynthesis	0	0	0	0	0	0	77.2789334403	65.1721369886	0	0
+COLANSYN-PWY: colanic acid building blocks biosynthesis|unclassified	0	0	0	0	0	0	51.4606199005	51.3997536101	0	0
+COMPLETE-ARO-PWY: superpathway of aromatic amino acid biosynthesis	0	0	0	0	105.3320014500	110.4358938996	191.3262069354	187.5902499448	0	0
+COMPLETE-ARO-PWY: superpathway of aromatic amino acid biosynthesis|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	3.6160086189	0	0	0	0
+COMPLETE-ARO-PWY: superpathway of aromatic amino acid biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	4.2916506722	4.2777903530	0	0	0	0
+COMPLETE-ARO-PWY: superpathway of aromatic amino acid biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	15.9792739216	15.7802052177	39.5758169890	31.0624218541	0	0
+COMPLETE-ARO-PWY: superpathway of aromatic amino acid biosynthesis|unclassified	0	0	0	0	72.8337325878	62.2550231812	105.4565817516	106.1488304843	0	0
+DAPLYSINESYN-PWY: L-lysine biosynthesis I	0	0	0	0	95.6545316955	81.7037646122	171.8899584859	156.8369953924	0	0
+DAPLYSINESYN-PWY: L-lysine biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	8.4052440819	3.8653314242	0	0	0
+DAPLYSINESYN-PWY: L-lysine biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	3.8718610961	5.7036642761	0	4.4727900306	0	0
+DAPLYSINESYN-PWY: L-lysine biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	9.1173402309	11.3368798409	27.6864064039	23.6799500420	0	0
+DAPLYSINESYN-PWY: L-lysine biosynthesis I|unclassified	0	0	0	0	45.5994330714	37.7214566272	110.1851139449	92.3762041672	0	0
+DTDPRHAMSYN-PWY: dTDP-&beta;-L-rhamnose biosynthesis	0	0	0	0	746.1102510341	656.6828301316	967.1603881409	582.0946495574	0	0
+DTDPRHAMSYN-PWY: dTDP-&beta;-L-rhamnose biosynthesis|g__Shewanella.s__Shewanella_colwelliana	0	0	0	0	0	0	7.4967647890	5.7125593914	0	0
+DTDPRHAMSYN-PWY: dTDP-&beta;-L-rhamnose biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	6.3458097982	0	11.0345503953	16.0621444484	0	0
+DTDPRHAMSYN-PWY: dTDP-&beta;-L-rhamnose biosynthesis|unclassified	0	0	0	0	742.9808364138	656.4904953630	937.5040829492	563.3702385508	0	0
+FAO-PWY: fatty acid &beta;-oxidation I (generic)	0	0	0	0	165.7056548485	147.9318666016	296.5416675367	286.5420375223	16.8410459936	17.9044351980
+FAO-PWY: fatty acid &beta;-oxidation I (generic)|g__Aliivibrio.s__Aliivibrio_sifiae	0	0	0	0	9.3503937008	8.3661417323	0	0	0	0
+FAO-PWY: fatty acid &beta;-oxidation I (generic)|g__Shewanella.s__Shewanella_colwelliana	0	0	0	0	0	0	6.1873997498	0	0	0
+FAO-PWY: fatty acid &beta;-oxidation I (generic)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	20.7659792321	21.0314427352	26.0080859243	21.3293692501	0	0
+FAO-PWY: fatty acid &beta;-oxidation I (generic)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	12.3693281854	9.8032058505	9.3055132745	13.1756046809	0.8845592756	2.6536778269
+FAO-PWY: fatty acid &beta;-oxidation I (generic)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	23.5369539067	22.0646407613	43.8879561926	47.3271917535	13.3363740591	12.2256259565
+FAO-PWY: fatty acid &beta;-oxidation I (generic)|unclassified	0	0	0	0	98.9704298514	86.1952102761	205.7617751778	198.8889150057	6.7552037989	0
+FASYN-ELONG-PWY: fatty acid elongation -- saturated	0	0	0	0	274.1144279297	297.5717324219	443.9178085336	404.3580451332	0	0
+FASYN-ELONG-PWY: fatty acid elongation -- saturated|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.9277745375	0	2.7064410173	0	0	0
+FASYN-ELONG-PWY: fatty acid elongation -- saturated|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	9.2466964871	0	8.5058882719	9.1559665738	0	0
+FASYN-ELONG-PWY: fatty acid elongation -- saturated|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	33.9260873832	35.1132602006	78.5226090338	63.1302847087	0	0
+FASYN-ELONG-PWY: fatty acid elongation -- saturated|unclassified	0	0	0	0	140.3846362697	151.7190518340	226.7385531988	211.8822314694	0	0
+FERMENTATION-PWY: mixed acid fermentation	0	0	0	0	120.7472138066	137.3350731596	222.8011789112	211.0447338155	7.4367594995	0
+FERMENTATION-PWY: mixed acid fermentation|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	7.0242362593	5.0905460313	9.4437955699	11.3987445569	0	0
+FERMENTATION-PWY: mixed acid fermentation|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	3.9450312218	5.2727236107	11.5282346090	13.9185722730	0	0
+FERMENTATION-PWY: mixed acid fermentation|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	18.9182782612	20.9713938200	42.0859782567	42.5781574613	0	0
+FERMENTATION-PWY: mixed acid fermentation|unclassified	0	0	0	0	24.8535738652	55.3450508127	95.4037973003	92.0643416627	0	0
+FOLSYN-PWY: superpathway of tetrahydrofolate biosynthesis and salvage	0	0	0	0	0	0	27.9927748568	0	0	0
+FOLSYN-PWY: superpathway of tetrahydrofolate biosynthesis and salvage|unclassified	0	0	0	0	0	0	24.1848415798	0	0	0
+GLCMANNANAUT-PWY: superpathway of N-acetylglucosamine, N-acetylmannosamine and N-acetylneuraminate degradation	0	0	0	0	13.2169457674	13.2391758637	0	0	0	0
+GLCMANNANAUT-PWY: superpathway of N-acetylglucosamine, N-acetylmannosamine and N-acetylneuraminate degradation|unclassified	0	0	0	0	0	12.5447487964	0	0	0	0
+GLUCONEO-PWY: gluconeogenesis I	0	0	0	0	565.9164941125	485.6763107567	509.8084497208	513.4294691409	0	0
+GLUCONEO-PWY: gluconeogenesis I|unclassified	0	0	0	0	479.2650439745	360.7449809804	424.7335856613	400.7502371623	0	0
+GLUTORN-PWY: L-ornithine biosynthesis I	0	0	0	0	72.8341111462	71.4201541667	130.5715125209	132.2206159002	8.6549426807	10.6425812036
+GLUTORN-PWY: L-ornithine biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	1.2351778656	1.5902802074	4.4131488852	0	0	0
+GLUTORN-PWY: L-ornithine biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	4.2349896873	6.0601222436	9.7674191350	9.8010545811	0	0
+GLUTORN-PWY: L-ornithine biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	15.0752835330	15.2770674059	30.9893291348	32.1919609898	0	0
+GLUTORN-PWY: L-ornithine biosynthesis I|unclassified	0	0	0	0	47.4347544725	51.3985398318	72.3473894872	70.2148929823	8.0490413036	9.2938292338
+GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)	0	0	0	0	64.5629093540	63.7452874551	144.6227183729	151.7437931252	0	6.2108422170
+GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.2467785516	3.7261337962	6.3687460555	5.5329642293	0	0
+GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	5.4982130924	6.3965680796	9.7552446937	9.2442065063	0	0
+GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	16.8159398336	14.4200874225	32.5271409654	31.0692654340	0	0
+GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)|unclassified	0	0	0	0	34.9301166707	39.5403047770	82.1106447502	87.2586037452	0	0
+GLYCOLYSIS: glycolysis I (from glucose 6-phosphate)	0	0	0	0	391.7891010003	369.3261714630	521.1337529697	486.1202022067	0	0
+GLYCOLYSIS: glycolysis I (from glucose 6-phosphate)|unclassified	0	0	0	0	223.9901240091	195.1747818518	373.8802475255	349.6795850379	0	0
+GLYOXYLATE-BYPASS: glyoxylate cycle	0	0	0	0	107.3654769616	115.2118571066	225.2018034623	229.0056189382	7.7787068502	11.7598090824
+GLYOXYLATE-BYPASS: glyoxylate cycle|unclassified	0	0	0	0	91.6012019909	98.5262501305	193.3189149402	196.5195068320	0	0
+GOLPDLCAT-PWY: superpathway of glycerol degradation to 1,3-propanediol	0	0	0	0	0	0	29.4184974890	34.2037636227	0	0
+GOLPDLCAT-PWY: superpathway of glycerol degradation to 1,3-propanediol|unclassified	0	0	0	0	0	0	27.9767335247	30.1491118786	0	0
+HEME-BIOSYNTHESIS-II-1: heme b biosynthesis V (aerobic)	0	0	0	0	40.6995851125	48.6278638956	112.8107763355	110.2249426034	0	7.3182739052
+HEME-BIOSYNTHESIS-II-1: heme b biosynthesis V (aerobic)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	10.9949167826	8.1234418525	4.5844152860	4.5792966854	0	0
+HEME-BIOSYNTHESIS-II-1: heme b biosynthesis V (aerobic)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	1.4405329972	0	5.7250542687	0	0
+HEME-BIOSYNTHESIS-II-1: heme b biosynthesis V (aerobic)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	13.4659130607	8.7140884673	34.5872643884	23.2917214227	0	0
+HEME-BIOSYNTHESIS-II-1: heme b biosynthesis V (aerobic)|unclassified	0	0	0	0	21.0185747693	29.5570925743	65.6731142165	62.2763086814	0	0
+HEME-BIOSYNTHESIS-II: heme b biosynthesis I (aerobic)	0	0	0	0	40.6995851125	48.6278638956	112.8107763355	105.6827222669	0	7.3182739052
+HEME-BIOSYNTHESIS-II: heme b biosynthesis I (aerobic)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.8686674207	2.1176504468	1.7501842299	2.9220957659	0	0
+HEME-BIOSYNTHESIS-II: heme b biosynthesis I (aerobic)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	1.4405329972	0	0	0	0
+HEME-BIOSYNTHESIS-II: heme b biosynthesis I (aerobic)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	13.4659130607	8.7140884673	18.1177079860	19.2121570435	0	0
+HEME-BIOSYNTHESIS-II: heme b biosynthesis I (aerobic)|unclassified	0	0	0	0	21.0185747693	29.5570925743	65.6731142165	62.2763086814	0	0
+HEMESYN2-PWY: heme b biosynthesis II (oxygen-independent)	0	0	0	0	51.3021657802	63.0208468438	121.8893536244	123.8787433748	14.3992909466	8.9157050815
+HEMESYN2-PWY: heme b biosynthesis II (oxygen-independent)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	8.2800909731	7.4009624752	4.1149520781	3.9592304637	0	0
+HEMESYN2-PWY: heme b biosynthesis II (oxygen-independent)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	1.9217032816	12.2708008457	12.5069483046	0	0
+HEMESYN2-PWY: heme b biosynthesis II (oxygen-independent)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	15.4058548891	14.9544814915	34.8487767566	24.0331336558	0	0
+HEMESYN2-PWY: heme b biosynthesis II (oxygen-independent)|unclassified	0	0	0	0	28.3803429391	41.3672161253	79.9407072554	87.7836097348	14.3992909466	6.4011444752
+HISDEG-PWY: L-histidine degradation I	0	0	0	0	1003.2219487128	1143.5849595532	1302.6396139577	1365.5922744837	5.5015213322	8.9744498069
+HISDEG-PWY: L-histidine degradation I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	5.1086387780	10.5100232188	9.1049457455	6.5698380224	0	0
+HISDEG-PWY: L-histidine degradation I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	5.3303688388	5.3443243692	5.1086950328	3.6263108981	0	0
+HISDEG-PWY: L-histidine degradation I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	11.3876324993	9.9091581310	23.5760686990	23.7226723793	0	0
+HISDEG-PWY: L-histidine degradation I|unclassified	0	0	0	0	973.1552844999	1117.6646241518	1242.2582843806	1315.9766294021	5.5015213322	8.9744498069
+HISTSYN-PWY: L-histidine biosynthesis	0	0	0	0	89.3327024412	64.5144028544	140.2687473115	141.1726994909	9.4323536177	0
+HISTSYN-PWY: L-histidine biosynthesis|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	2.8811738533	3.9362005414	4.8245513164	4.6231949400	0	0
+HISTSYN-PWY: L-histidine biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	3.8173050183	0	5.2441882855	0	0
+HISTSYN-PWY: L-histidine biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	8.4285584534	3.8087345326	24.5541170694	24.7761435778	0	0
+HISTSYN-PWY: L-histidine biosynthesis|unclassified	0	0	0	0	57.1586313455	40.3451764998	85.5247706128	89.8703495100	7.8875798251	0
+HOMOSER-METSYN-PWY: L-methionine biosynthesis I	0	0	0	0	23.4548323328	0	15.2041690246	18.2759825842	0	0
+HOMOSER-METSYN-PWY: L-methionine biosynthesis I|unclassified	0	0	0	0	19.5895047230	0	14.7433918260	17.3226605036	0	0
+HSERMETANA-PWY: L-methionine biosynthesis III	0	0	0	0	153.5935131739	173.8612254408	139.5894553356	136.4976539254	0	0
+HSERMETANA-PWY: L-methionine biosynthesis III|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	1.2118097459	0	2.2791666002	2.0367981533	0	0
+HSERMETANA-PWY: L-methionine biosynthesis III|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	11.0981308411	0	15.7054526426	21.5531203304	0	0
+HSERMETANA-PWY: L-methionine biosynthesis III|unclassified	0	0	0	0	148.5760117363	168.8694159141	73.0563657970	76.7813085906	0	0
+ILEUSYN-PWY: L-isoleucine biosynthesis I (from threonine)	0	0	0	0	296.3862151561	303.4633838718	341.6933699900	354.0228058555	10.3162805739	11.6077032521
+ILEUSYN-PWY: L-isoleucine biosynthesis I (from threonine)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	6.3931178273	7.9872783384	14.5359863305	5.7284473477	0	0
+ILEUSYN-PWY: L-isoleucine biosynthesis I (from threonine)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	12.6622444912	6.3848074535	18.5617034733	16.0352701028	0	0
+ILEUSYN-PWY: L-isoleucine biosynthesis I (from threonine)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	12.9626705923	10.8192973106	35.8594321236	38.0682025239	0	3.2908078370
+ILEUSYN-PWY: L-isoleucine biosynthesis I (from threonine)|unclassified	0	0	0	0	240.7063180729	253.1565688511	239.0314532122	269.5711345299	0	0
+MET-SAM-PWY: superpathway of S-adenosyl-L-methionine biosynthesis	0	0	0	0	42.1723920704	0	29.2737270526	34.9693626378	0	0
+MET-SAM-PWY: superpathway of S-adenosyl-L-methionine biosynthesis|unclassified	0	0	0	0	29.9866071945	0	27.1817433305	31.6555822489	0	0
+METSYN-PWY: superpathway of L-homoserine and L-methionine biosynthesis	0	0	0	0	38.6372743345	0	25.8980764670	30.9794888359	0	0
+METSYN-PWY: superpathway of L-homoserine and L-methionine biosynthesis|unclassified	0	0	0	0	31.9538693813	0	24.7580436149	28.8780522038	0	0
+NAGLIPASYN-PWY: lipid IVA biosynthesis (E. coli)	0	0	0	0	50.8078230829	46.4147920817	123.7257185996	117.4762675025	0	0
+NAGLIPASYN-PWY: lipid IVA biosynthesis (E. coli)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	2.3542106038	1.7229159564	0	0	0	0
+NAGLIPASYN-PWY: lipid IVA biosynthesis (E. coli)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	11.1729292926	13.8464156302	30.6597904702	30.5125758756	0	0
+NAGLIPASYN-PWY: lipid IVA biosynthesis (E. coli)|unclassified	0	0	0	0	16.9924522285	17.4386024918	60.0685540116	57.1091386575	0	0
+NONMEVIPP-PWY: methylerythritol phosphate pathway I	0	0	0	0	132.9642640232	139.9529139879	255.3880959480	248.1195162205	0	0
+NONMEVIPP-PWY: methylerythritol phosphate pathway I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	2.3675510240	0	3.3693265860	3.8235142169	0	0
+NONMEVIPP-PWY: methylerythritol phosphate pathway I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	9.3386159965	0	9.3100343338	0	0	0
+NONMEVIPP-PWY: methylerythritol phosphate pathway I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	9.0919607225	11.4748472852	25.6029435780	25.4613301923	0	0
+NONMEVIPP-PWY: methylerythritol phosphate pathway I|unclassified	0	0	0	0	73.7621798141	70.5639161137	157.7412249097	152.6881703490	0	0
+NONOXIPENT-PWY: pentose phosphate pathway (non-oxidative branch) I	0	0	0	0	307.6726334273	352.7325555030	445.6323574156	431.6972351283	17.8646318717	24.9090574474
+NONOXIPENT-PWY: pentose phosphate pathway (non-oxidative branch) I|g__Aliivibrio.s__Aliivibrio_sifiae	0	0	0	0	3.2944044540	9.7991180794	0	0	0	0
+NONOXIPENT-PWY: pentose phosphate pathway (non-oxidative branch) I|g__Photobacterium.s__Photobacterium_sanguinicancri	0	0	0	0	2.5493945188	5.2253732399	0	0	0	0
+NONOXIPENT-PWY: pentose phosphate pathway (non-oxidative branch) I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	13.1555369705	12.8277076645	8.7012004490	14.5351433256	0	0
+NONOXIPENT-PWY: pentose phosphate pathway (non-oxidative branch) I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	13.8115628782	10.9487175996	21.0319569337	26.7944962939	0	4.0892579816
+NONOXIPENT-PWY: pentose phosphate pathway (non-oxidative branch) I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	30.0750875804	23.0067192412	63.5053249062	62.5421775245	0	13.0954329678
+NONOXIPENT-PWY: pentose phosphate pathway (non-oxidative branch) I|unclassified	0	0	0	0	115.2922008759	150.6340159150	178.3135773180	137.9135582269	0	0
+OANTIGEN-PWY: O-antigen building blocks biosynthesis (E. coli)	0	0	0	0	90.0244421180	63.5967024077	143.0121373017	123.0145864736	0	0
+OANTIGEN-PWY: O-antigen building blocks biosynthesis (E. coli)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	0	0	14.0109822932	16.5605548097	0	0
+OANTIGEN-PWY: O-antigen building blocks biosynthesis (E. coli)|unclassified	0	0	0	0	64.5085430636	40.9247386803	102.6866897492	64.2359081774	0	0
+P101-PWY: ectoine biosynthesis	0	0	0	0	14.7305163114	21.0739626788	61.5875689981	60.8745878920	9.6916621056	0
+P101-PWY: ectoine biosynthesis|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	8.4787109461	30.0114361932	23.6073468378	0	0
+P101-PWY: ectoine biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	0	7.0822821213	6.4446602507	0	0
+P101-PWY: ectoine biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	0	4.2182389464	0	14.5122660692	0	0
+P105-PWY: TCA cycle IV (2-oxoglutarate decarboxylase)	0	0	0	0	0	7.7362429824	0	15.6756690973	0	0
+P105-PWY: TCA cycle IV (2-oxoglutarate decarboxylase)|unclassified	0	0	0	0	0	0	0	15.6330531372	0	0
+P108-PWY: pyruvate fermentation to propanoate I	0	0	0	0	20.3532879510	16.9535695498	0	0	0	0
+P108-PWY: pyruvate fermentation to propanoate I|unclassified	0	0	0	0	14.1253898709	16.0230981270	0	0	0	0
+P161-PWY: acetylene degradation (anaerobic)	0	0	0	0	64.4657159681	65.8590240924	91.9275651079	84.2135937724	0	0
+P161-PWY: acetylene degradation (anaerobic)|unclassified	0	0	0	0	60.9633908147	58.8430327092	88.1748610525	80.5826705857	0	0
+P163-PWY: L-lysine fermentation to acetate and butanoate	0	0	0	0	0	32.5428384700	0	0	0	0
+P163-PWY: L-lysine fermentation to acetate and butanoate|unclassified	0	0	0	0	0	32.5362286306	0	0	0	0
+P164-PWY: purine nucleobases degradation I (anaerobic)	0	0	0	0	0	0	22.7468349756	18.0145866039	0	0
+P23-PWY: reductive TCA cycle I	0	0	0	0	123.4795605423	105.1987624648	174.5958335470	186.4286471943	0	0
+P23-PWY: reductive TCA cycle I|unclassified	0	0	0	0	24.8928159757	82.4387532129	126.4981123658	135.2934154249	0	0
+P4-PWY: superpathway of L-lysine, L-threonine and L-methionine biosynthesis I	0	0	0	0	0	0	22.8479370362	0	0	0
+P4-PWY: superpathway of L-lysine, L-threonine and L-methionine biosynthesis I|unclassified	0	0	0	0	0	0	21.3879534899	0	0	0
+P42-PWY: incomplete reductive TCA cycle	0	0	0	0	77.7384150645	57.6407781303	171.2898838498	172.8967772929	0	0
+P42-PWY: incomplete reductive TCA cycle|unclassified	0	0	0	0	39.7365029135	49.2584413966	102.6657821071	110.0285436831	0	0
+PANTO-PWY: phosphopantothenate biosynthesis I	0	0	0	0	90.3387449814	114.7072017372	165.8098992849	154.1939302418	6.6022516633	6.2679342366
+PANTO-PWY: phosphopantothenate biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.0410542321	2.1336292251	2.4970087916	2.2375536081	0	0
+PANTO-PWY: phosphopantothenate biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	2.4042073629	0	0	0	0	0
+PANTO-PWY: phosphopantothenate biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	8.2612182615	15.1337182705	20.5503808195	39.5003355287	0	0
+PANTO-PWY: phosphopantothenate biosynthesis I|unclassified	0	0	0	0	52.9292977797	79.0639831228	88.2282315999	81.8138560994	6.6022516633	6.2679342366
+PANTOSYN-PWY: superpathway of coenzyme A biosynthesis I (bacteria)	0	0	0	0	86.2578131397	94.1597221511	160.0440083671	164.0077169374	0	5.9344758602
+PANTOSYN-PWY: superpathway of coenzyme A biosynthesis I (bacteria)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	6.8741949021	10.6582939300	19.9597700826	21.1181301405	0	0
+PANTOSYN-PWY: superpathway of coenzyme A biosynthesis I (bacteria)|unclassified	0	0	0	0	50.9803450396	49.3190708670	99.9685702166	101.8525185615	0	0
+PENTOSE-P-PWY: pentose phosphate pathway	0	0	0	0	77.0829702956	74.9176723118	97.1201361185	93.3734180524	0	0
+PENTOSE-P-PWY: pentose phosphate pathway|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	9.2240069879	7.4777756932	8.7909551875	9.9737322409	0	0
+PENTOSE-P-PWY: pentose phosphate pathway|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	8.0366248816	6.3357264021	14.0393833810	10.3042880831	0	0
+PENTOSE-P-PWY: pentose phosphate pathway|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	18.7982564003	13.6213051045	26.8838072955	31.0193630618	0	0
+PENTOSE-P-PWY: pentose phosphate pathway|unclassified	0	0	0	0	20.9487136491	30.4748487611	18.7518367825	0	0	0
+PEPTIDOGLYCANSYN-PWY: peptidoglycan biosynthesis I (meso-diaminopimelate containing)	0	0	0	0	89.7471465327	95.5407148129	144.0899752931	137.8864964334	6.4981237291	0
+PEPTIDOGLYCANSYN-PWY: peptidoglycan biosynthesis I (meso-diaminopimelate containing)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	4.3463734714	4.0211953774	4.3839574374	2.8669034447	0	0
+PEPTIDOGLYCANSYN-PWY: peptidoglycan biosynthesis I (meso-diaminopimelate containing)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	7.0101258276	5.8108272435	4.8530549314	4.0220130705	0	0
+PEPTIDOGLYCANSYN-PWY: peptidoglycan biosynthesis I (meso-diaminopimelate containing)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	10.6921256866	10.4169957870	28.2738513597	25.2046371006	0	0
+PEPTIDOGLYCANSYN-PWY: peptidoglycan biosynthesis I (meso-diaminopimelate containing)|unclassified	0	0	0	0	40.3926886280	44.4482192958	76.7776902724	72.7354571059	0	0
+PHOSLIPSYN-PWY: superpathway of phospholipid biosynthesis I (bacteria)	0	0	0	0	78.0253165484	66.2039131396	136.6280675407	142.5109709513	6.3127886961	0
+PHOSLIPSYN-PWY: superpathway of phospholipid biosynthesis I (bacteria)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	3.0397802152	4.9314443028	7.5038037837	0	0
+PHOSLIPSYN-PWY: superpathway of phospholipid biosynthesis I (bacteria)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	4.4507002120	7.0839121595	7.5393236885	7.7093235499	0	0
+PHOSLIPSYN-PWY: superpathway of phospholipid biosynthesis I (bacteria)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	15.5176090802	10.8388585870	37.9298278575	37.3941181163	0	0
+PHOSLIPSYN-PWY: superpathway of phospholipid biosynthesis I (bacteria)|unclassified	0	0	0	0	45.7167024504	33.9252479958	66.3791358336	69.3941323702	0	0
+POLYAMSYN-PWY: superpathway of polyamine biosynthesis I	0	0	0	0	17.4138411662	15.0090612810	0	0	0	0
+POLYISOPRENSYN-PWY: polyisoprenoid biosynthesis (E. coli)	0	0	0	0	35.2276332570	41.8390371003	33.7844558220	41.0036282892	0	0
+POLYISOPRENSYN-PWY: polyisoprenoid biosynthesis (E. coli)|unclassified	0	0	0	0	27.5413072458	31.6892495426	31.8204765252	36.9070813557	0	0
+PPGPPMET-PWY: ppGpp metabolism	0	0	0	0	61.1636185021	68.7775415543	88.3339006382	86.3514749575	0	0
+PPGPPMET-PWY: ppGpp metabolism|unclassified	0	0	0	0	28.6876132523	39.5768960594	41.6070348416	36.1789770472	0	0
+PWY-1042: glycolysis IV	0	0	0	0	406.2652027174	317.5877816371	580.0315747294	542.5182973613	0	0
+PWY-1042: glycolysis IV|g__Aliivibrio.s__Aliivibrio_sifiae	0	0	0	0	4.4185575553	7.4573385856	0	0	0	0
+PWY-1042: glycolysis IV|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	6.8700771263	7.0059198565	14.5241820855	11.9380277376	0	0
+PWY-1042: glycolysis IV|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	6.9587890593	4.0109349869	15.9445847234	11.8889257817	0	0
+PWY-1042: glycolysis IV|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	23.2876096187	24.6903255719	47.9130335669	54.1160680868	0	0
+PWY-1042: glycolysis IV|unclassified	0	0	0	0	313.0114739751	201.1639224356	405.4947011514	401.0767986578	0	0
+PWY-1269: CMP-3-deoxy-D-manno-octulosonate biosynthesis	0	0	0	0	64.6008559693	89.1196499984	170.1622009834	193.6014441272	5.7306604825	11.3026186230
+PWY-1269: CMP-3-deoxy-D-manno-octulosonate biosynthesis|g__Shewanella.s__Shewanella_colwelliana	0	0	0	0	0	0	0	6.0805675196	0	0
+PWY-1269: CMP-3-deoxy-D-manno-octulosonate biosynthesis|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	5.5029508601	5.3655264923	1.7225704579	0	0	0
+PWY-1269: CMP-3-deoxy-D-manno-octulosonate biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	4.5510571727	2.0444671607	6.7171720948	5.5758021715	0	0
+PWY-1269: CMP-3-deoxy-D-manno-octulosonate biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	15.3286070128	17.1402289799	42.5632114360	46.0035784835	0	0
+PWY-1269: CMP-3-deoxy-D-manno-octulosonate biosynthesis|unclassified	0	0	0	0	36.7401043294	52.0748627806	104.9761195679	110.1520686394	0	7.9877873725
+PWY-241: C4 photosynthetic carbon assimilation cycle, NADP-ME type	0	0	0	0	120.9660759700	128.0476267616	170.5116208382	84.3227202309	0	0
+PWY-241: C4 photosynthetic carbon assimilation cycle, NADP-ME type|unclassified	0	0	0	0	62.8346039462	68.4125852620	103.2660473635	62.4398173548	0	0
+PWY-2941: L-lysine biosynthesis II	0	0	0	0	16.1130591514	0	82.1038191492	90.1136001190	0	0
+PWY-2941: L-lysine biosynthesis II|unclassified	0	0	0	0	15.2619177595	0	70.6381430512	72.0238641648	0	0
+PWY-3001: superpathway of L-isoleucine biosynthesis I	0	0	0	0	167.4786199484	143.0191861513	242.6785772912	250.5049301719	0	0
+PWY-3001: superpathway of L-isoleucine biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	7.6354188036	7.1544266051	4.1189221897	4.1048005335	0	0
+PWY-3001: superpathway of L-isoleucine biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	11.4247197072	9.6375861751	15.7918626699	14.4847085910	0	0
+PWY-3001: superpathway of L-isoleucine biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	15.2710970723	11.8860246537	36.8415358377	38.4613244348	0	0
+PWY-3001: superpathway of L-isoleucine biosynthesis I|unclassified	0	0	0	0	119.7788463175	89.5270535849	152.2585906298	167.5367370405	0	0
+PWY-3781: aerobic respiration I (cytochrome c)	0	0	0	0	0	0	0	47.5359115684	10.4720234575	0
+PWY-3781: aerobic respiration I (cytochrome c)|unclassified	0	0	0	0	0	0	0	47.5049194688	10.4720234575	0
+PWY-3841: folate transformations II (plants)	0	0	0	0	1197.0094562232	1199.6978094568	1395.3352692894	1401.3235561291	0	9.4011116907
+PWY-3841: folate transformations II (plants)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	7.7928521770	8.4836160174	5.1407508737	14.1124866413	0	0
+PWY-3841: folate transformations II (plants)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	7.3290041734	5.0671682146	11.9601678581	9.5154750702	0	0
+PWY-3841: folate transformations II (plants)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	12.3841099712	11.8237212529	25.7856699843	34.6803621799	0	0
+PWY-3841: folate transformations II (plants)|unclassified	0	0	0	0	1163.6168123145	1174.5396323773	1336.2731397249	1342.4184224758	0	8.5085531711
+PWY-4041: &gamma;-glutamyl cycle	0	0	0	0	94.7874512256	43.7057713890	55.5108088194	87.2680870744	0	0
+PWY-4041: &gamma;-glutamyl cycle|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	6.3461595145	4.3461912767	6.2994850477	4.1143884223	0	0
+PWY-4041: &gamma;-glutamyl cycle|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	6.4999660437	6.8900713111	8.3261782140	8.3231302125	0	0
+PWY-4041: &gamma;-glutamyl cycle|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	19.3760690786	22.3812384618	29.9809265709	29.8632381224	0	0
+PWY-4041: &gamma;-glutamyl cycle|unclassified	0	0	0	0	58.0407542116	0	0	40.4858035390	0	0
+PWY-5022: 4-aminobutanoate degradation V	0	0	0	0	18.7342699750	0	0	0	0	0
+PWY-5022: 4-aminobutanoate degradation V|unclassified	0	0	0	0	18.7342699750	0	0	0	0	0
+PWY-5097: L-lysine biosynthesis VI	0	0	0	0	102.3529291376	82.4047486126	182.9730696669	168.9039279094	0	0
+PWY-5097: L-lysine biosynthesis VI|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	7.3632659820	3.1511242913	0	0	0
+PWY-5097: L-lysine biosynthesis VI|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	3.6749777833	5.6552909583	0	3.9805062173	0	0
+PWY-5097: L-lysine biosynthesis VI|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	7.8607453690	10.1484047280	28.2897762230	22.8249865834	0	0
+PWY-5097: L-lysine biosynthesis VI|unclassified	0	0	0	0	65.8501215084	43.7937554753	120.9594209062	100.0126422299	0	0
+PWY-5100: pyruvate fermentation to acetate and lactate II	0	0	0	0	53.8350553237	32.9304446059	56.7286892351	57.7375450116	0	0
+PWY-5100: pyruvate fermentation to acetate and lactate II|unclassified	0	0	0	0	53.7345694468	32.8966313264	56.6071904140	57.6054449578	0	0
+PWY-5103: L-isoleucine biosynthesis III	0	0	0	0	243.8364141107	255.3422968501	341.7391461613	338.9368003607	9.2311259651	10.8285672151
+PWY-5103: L-isoleucine biosynthesis III|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	5.5616972512	7.2290531390	12.6060906372	4.3721473085	0	0
+PWY-5103: L-isoleucine biosynthesis III|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	12.0340420245	5.1808791132	17.4884748999	14.4978514785	0	0
+PWY-5103: L-isoleucine biosynthesis III|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	11.6250179915	9.3683874870	33.3960975500	35.0168092451	0	2.4563904577
+PWY-5103: L-isoleucine biosynthesis III|unclassified	0	0	0	0	198.0892708952	211.8797764742	303.9839973843	302.6071502482	0	0
+PWY-5104: L-isoleucine biosynthesis IV	0	0	0	0	0	0	7.4383019719	0	0	0
+PWY-5104: L-isoleucine biosynthesis IV|unclassified	0	0	0	0	0	0	7.3940124521	0	0	0
+PWY-5121: superpathway of geranylgeranyl diphosphate biosynthesis II (via MEP)	0	0	0	0	46.1716882217	40.0465590062	0	0	0	0
+PWY-5121: superpathway of geranylgeranyl diphosphate biosynthesis II (via MEP)|unclassified	0	0	0	0	31.5078015169	33.9648426405	0	0	0	0
+PWY-5136: fatty acid &beta;-oxidation II (plant peroxisome)	0	0	0	0	165.1659948996	142.3938667481	298.6082215713	284.7979128658	8.9406469297	0
+PWY-5136: fatty acid &beta;-oxidation II (plant peroxisome)|g__Aliivibrio.s__Aliivibrio_sifiae	0	0	0	0	7.9381658659	0	0	0	0	0
+PWY-5136: fatty acid &beta;-oxidation II (plant peroxisome)|g__Shewanella.s__Shewanella_colwelliana	0	0	0	0	0	0	5.8151677383	0	0	0
+PWY-5136: fatty acid &beta;-oxidation II (plant peroxisome)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	20.2963016040	20.4799904494	25.9864909358	19.0778354018	0	0
+PWY-5136: fatty acid &beta;-oxidation II (plant peroxisome)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	12.1947694564	9.4008925930	8.8880536594	12.6450413593	0	0
+PWY-5136: fatty acid &beta;-oxidation II (plant peroxisome)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	16.8718388401	15.4324889033	38.2305859947	43.4007322349	0	0
+PWY-5136: fatty acid &beta;-oxidation II (plant peroxisome)|unclassified	0	0	0	0	99.4989045691	81.3336960793	206.1459654661	200.7646071570	6.3534997737	0
+PWY-5138: fatty acid &beta;-oxidation IV (unsaturated, even number)	0	0	0	0	147.3318599325	137.3536261717	254.5364091124	259.2514024075	18.4875808090	19.6985666074
+PWY-5138: fatty acid &beta;-oxidation IV (unsaturated, even number)|g__Aliivibrio.s__Aliivibrio_sifiae	0	0	0	0	9.3503937008	8.3661417323	0	0	0	0
+PWY-5138: fatty acid &beta;-oxidation IV (unsaturated, even number)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	15.1330849211	15.4288112122	23.0449818270	22.5671885917	0	0
+PWY-5138: fatty acid &beta;-oxidation IV (unsaturated, even number)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	10.7974262307	7.9535070102	6.5818045361	10.3834306030	0.9814074336	2.9442223008
+PWY-5138: fatty acid &beta;-oxidation IV (unsaturated, even number)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	24.6474314073	23.0820675453	46.8440261713	46.7095075371	14.0899969826	12.8312532479
+PWY-5138: fatty acid &beta;-oxidation IV (unsaturated, even number)|unclassified	0	0	0	0	86.5378673737	81.6431316818	174.0277484841	176.1332329791	0	0
+PWY-5154: L-arginine biosynthesis III (via N-acetyl-L-citrulline)	0	0	0	0	98.2570119993	90.8795932442	144.3650066101	143.6759553984	8.1050694697	0
+PWY-5154: L-arginine biosynthesis III (via N-acetyl-L-citrulline)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	2.5134680784	2.9018280039	0	0	0
+PWY-5154: L-arginine biosynthesis III (via N-acetyl-L-citrulline)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	3.5997081528	2.6437719656	0	11.5390436126	0	0
+PWY-5154: L-arginine biosynthesis III (via N-acetyl-L-citrulline)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	13.6532129484	12.0136496384	23.9681731449	24.2037530440	0	0
+PWY-5154: L-arginine biosynthesis III (via N-acetyl-L-citrulline)|unclassified	0	0	0	0	58.0841989193	29.2293049506	86.5041919798	94.7097961381	6.7832268321	0
+PWY-5188: tetrapyrrole biosynthesis I (from glutamate)	0	0	0	0	136.6999509857	140.9141648837	196.9719952120	185.7269106252	0	0
+PWY-5188: tetrapyrrole biosynthesis I (from glutamate)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	3.0326815174	0	5.1789279544	0	0
+PWY-5188: tetrapyrrole biosynthesis I (from glutamate)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	1.6947123629	8.8144865250	2.7384254973	0	0
+PWY-5188: tetrapyrrole biosynthesis I (from glutamate)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	0	7.2143192634	18.6493580211	19.5589783800	0	0
+PWY-5188: tetrapyrrole biosynthesis I (from glutamate)|unclassified	0	0	0	0	99.1276139849	105.3817828736	141.3645417582	125.7544020661	0	0
+PWY-5189: tetrapyrrole biosynthesis II (from glycine)	0	0	0	0	13.9327667425	13.9731894078	14.1863798620	14.1848896195	0	0
+PWY-5189: tetrapyrrole biosynthesis II (from glycine)|unclassified	0	0	0	0	13.9204642415	13.8862554549	14.0165726365	14.0056636380	0	0
+PWY-5345: superpathway of L-methionine biosynthesis (by sulfhydrylation)	0	0	0	0	173.8035732385	148.5725140767	213.9140118848	215.2339384721	0	0
+PWY-5345: superpathway of L-methionine biosynthesis (by sulfhydrylation)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	2.6051750253	0	4.1028596601	4.8531434493	0	0
+PWY-5345: superpathway of L-methionine biosynthesis (by sulfhydrylation)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	19.1883637145	0	29.4238897016	31.9906620694	0	0
+PWY-5345: superpathway of L-methionine biosynthesis (by sulfhydrylation)|unclassified	0	0	0	0	125.1720339205	91.2785457184	119.1261683179	125.2219788941	0	0
+PWY-5347: superpathway of L-methionine biosynthesis (transsulfuration)	0	0	0	0	41.9660970451	0	29.0998502608	34.7181217364	0	0
+PWY-5347: superpathway of L-methionine biosynthesis (transsulfuration)|unclassified	0	0	0	0	34.5875563004	0	27.7477741720	32.2868520600	0	0
+PWY-5384: sucrose degradation IV (sucrose phosphorylase)	0	0	0	0	28.0860234849	22.2264533503	8.9400406133	0	0	0
+PWY-5384: sucrose degradation IV (sucrose phosphorylase)|unclassified	0	0	0	0	16.4977271062	8.6475370459	8.7872039922	0	0	0
+PWY-5484: glycolysis II (from fructose 6-phosphate)	0	0	0	0	270.8951162498	243.8205799175	388.1581658035	372.8395739588	0	0
+PWY-5484: glycolysis II (from fructose 6-phosphate)|unclassified	0	0	0	0	135.8193761964	113.2572310942	256.2915510553	245.5669374781	0	0
+PWY-561: superpathway of glyoxylate cycle and fatty acid degradation	0	0	0	0	0	12.9224102511	85.3573261267	83.9560342605	0	0
+PWY-561: superpathway of glyoxylate cycle and fatty acid degradation|unclassified	0	0	0	0	0	12.6227733707	80.8700985707	79.5704640335	0	0
+PWY-5659: GDP-mannose biosynthesis	0	0	0	0	20.5470267677	31.5256117367	76.6692636741	68.8193727984	0	0
+PWY-5659: GDP-mannose biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	5.0290858354	5.6652076514	7.6662460118	5.7575214417	0	0
+PWY-5659: GDP-mannose biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	10.3680564632	7.0109597735	20.6275594212	18.3449899837	0	0
+PWY-5659: GDP-mannose biosynthesis|unclassified	0	0	0	0	0	14.9007146059	39.8655580565	46.3592131992	0	0
+PWY-5667: CDP-diacylglycerol biosynthesis I	0	0	0	0	87.4338787691	74.4862852520	143.5633644485	149.3820144609	5.4130525005	0
+PWY-5667: CDP-diacylglycerol biosynthesis I|g__Shewanella.s__Shewanella_colwelliana	0	0	0	0	0	0	6.4811181080	0	0	0
+PWY-5667: CDP-diacylglycerol biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	9.4945079805	7.9476527614	11.2122786212	7.8128250110	0	0
+PWY-5667: CDP-diacylglycerol biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	4.0382880813	5.9822668518	6.7251323929	8.5109642448	0	0
+PWY-5667: CDP-diacylglycerol biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	14.0642278798	13.5621011270	41.1524445569	39.3593414481	0	0
+PWY-5667: CDP-diacylglycerol biosynthesis I|unclassified	0	0	0	0	44.2042393256	31.9222939765	78.3489496586	81.7208194135	4.6771493175	0
+PWY-5675: nitrate reduction V (assimilatory)	0	0	0	0	62.1431013411	55.6156642518	39.1608431435	31.1226136597	0	0
+PWY-5675: nitrate reduction V (assimilatory)|unclassified	0	0	0	0	51.3085507720	45.0586583618	35.6459568381	28.7462353710	0	0
+PWY-5686: UMP biosynthesis I	0	0	0	0	463.9410756806	430.4004049833	304.5525181970	350.4081951771	0	8.0703922903
+PWY-5686: UMP biosynthesis I|g__Shewanella.s__Shewanella_colwelliana	0	0	0	0	0	0	0	7.8733530079	0	0
+PWY-5686: UMP biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	5.6576507966	4.8082257833	8.2322228180	5.0936733486	0	0
+PWY-5686: UMP biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	11.3935084237	6.2786486621	7.6867645270	10.8840954592	0	0
+PWY-5686: UMP biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	16.7189413965	7.8989680514	28.8262136153	28.6554768996	0	0
+PWY-5686: UMP biosynthesis I|unclassified	0	0	0	0	415.9095291549	374.2136220456	221.6561251670	272.0430168925	0	0
+PWY-5690: TCA cycle II (plants and fungi)	0	0	0	0	0	8.0864742700	49.3940636821	46.0728131787	0	0
+PWY-5690: TCA cycle II (plants and fungi)|unclassified	0	0	0	0	0	8.0844340527	49.1990996885	45.8993189354	0	0
+PWY-5695: inosine 5'-phosphate degradation	0	0	0	0	245.9098680193	214.0617329761	327.7491859058	325.7261995882	9.8214317362	15.5078134778
+PWY-5695: inosine 5'-phosphate degradation|g__Aliivibrio.s__Aliivibrio_sifiae	0	0	0	0	0	12.8010617041	0	0	0	0
+PWY-5695: inosine 5'-phosphate degradation|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	13.0209163502	9.7470173695	13.7103808136	17.2284489090	0	0
+PWY-5695: inosine 5'-phosphate degradation|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	21.9761434747	22.9943312316	25.9701833487	43.6523670887	6.5133903232	0
+PWY-5695: inosine 5'-phosphate degradation|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	17.5618276237	17.9655973267	48.3465976675	44.4933680095	2.2606452867	0
+PWY-5695: inosine 5'-phosphate degradation|unclassified	0	0	0	0	167.3703915378	89.4631054463	200.1567565835	156.8227712868	0	0
+PWY-5723: Rubisco shunt	0	0	0	0	88.5464482390	121.6971661373	261.5039821964	264.4639864831	0	0
+PWY-5723: Rubisco shunt|unclassified	0	0	0	0	69.4635602795	87.1451144615	165.0916440148	139.4869154751	0	0
+PWY-5837: 2-carboxy-1,4-naphthoquinol biosynthesis	0	0	0	0	16.1579973294	14.0701971689	56.7924124974	60.9712370706	0	0
+PWY-5837: 2-carboxy-1,4-naphthoquinol biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	0	7.7902155924	6.1121778308	0	0
+PWY-5837: 2-carboxy-1,4-naphthoquinol biosynthesis|unclassified	0	0	0	0	0	0	33.1860602093	29.1970756699	0	0
+PWY-5838: superpathway of menaquinol-8 biosynthesis I	0	0	0	0	36.5029562860	33.0543522011	101.2673058041	112.2726445935	0	0
+PWY-5838: superpathway of menaquinol-8 biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	0	7.0193528401	10.4637701003	0	0
+PWY-5838: superpathway of menaquinol-8 biosynthesis I|unclassified	0	0	0	0	0	0	54.4655372486	55.6217062459	0	0
+PWY-5840: superpathway of menaquinol-7 biosynthesis	0	0	0	0	0	0	90.3582685617	94.7093859083	0	0
+PWY-5840: superpathway of menaquinol-7 biosynthesis|unclassified	0	0	0	0	0	0	33.7700386556	29.9344257311	0	0
+PWY-5845: superpathway of menaquinol-9 biosynthesis	0	0	0	0	0	0	90.3582685617	94.7093859083	0	0
+PWY-5850: superpathway of menaquinol-6 biosynthesis	0	0	0	0	0	0	90.3582685617	94.7093859083	0	0
+PWY-5855: ubiquinol-7 biosynthesis (early decarboxylation)	0	0	0	0	44.3359982236	42.7242831904	93.8257325158	95.9611448185	0	0
+PWY-5855: ubiquinol-7 biosynthesis (early decarboxylation)|unclassified	0	0	0	0	32.5116113353	24.5792045125	73.6917748527	68.4834504685	0	0
+PWY-5860: superpathway of demethylmenaquinol-6 biosynthesis I	0	0	0	0	0	0	68.0846086336	71.9611854849	0	0
+PWY-5861: superpathway of demethylmenaquinol-8 biosynthesis I	0	0	0	0	25.3419588731	22.9528412728	77.5235459473	87.5749485113	0	0
+PWY-5861: superpathway of demethylmenaquinol-8 biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	0	9.3061925897	9.2339328205	0	0
+PWY-5861: superpathway of demethylmenaquinol-8 biosynthesis I|unclassified	0	0	0	0	0	0	40.1447081927	41.2958490178	0	0
+PWY-5862: superpathway of demethylmenaquinol-9 biosynthesis	0	0	0	0	0	0	68.0846086336	71.9611854849	0	0
+PWY-5896: superpathway of menaquinol-10 biosynthesis	0	0	0	0	0	0	90.3582685617	94.7093859083	0	0
+PWY-5897: superpathway of menaquinol-11 biosynthesis	0	0	0	0	34.2860190341	30.9128231443	99.0023120881	109.7670186795	0	0
+PWY-5897: superpathway of menaquinol-11 biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	0	7.0324096189	10.0737989837	0	0
+PWY-5897: superpathway of menaquinol-11 biosynthesis|unclassified	0	0	0	0	0	0	55.2663248979	55.0795130873	0	0
+PWY-5898: superpathway of menaquinol-12 biosynthesis	0	0	0	0	34.2860190341	30.9128231443	99.0023120881	109.7670186795	0	0
+PWY-5898: superpathway of menaquinol-12 biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	0	7.0324096189	10.0737989837	0	0
+PWY-5898: superpathway of menaquinol-12 biosynthesis|unclassified	0	0	0	0	0	0	55.2663248979	55.0795130873	0	0
+PWY-5899: superpathway of menaquinol-13 biosynthesis	0	0	0	0	34.2860190341	30.9128231443	99.0023120881	109.7670186795	0	0
+PWY-5899: superpathway of menaquinol-13 biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	0	7.0324096189	10.0737989837	0	0
+PWY-5899: superpathway of menaquinol-13 biosynthesis|unclassified	0	0	0	0	0	0	55.2663248979	55.0795130873	0	0
+PWY-5913: partial TCA cycle (obligate autotrophs)	0	0	0	0	88.9670157422	86.4904335436	73.2454124058	71.4025100138	7.1029254516	0
+PWY-5913: partial TCA cycle (obligate autotrophs)|unclassified	0	0	0	0	54.1148176952	59.1396451407	59.4302888080	59.1236976305	7.1029254516	0
+PWY-5918: superpathway of heme b biosynthesis from glutamate	0	0	0	0	38.9253561662	48.3804237143	71.6096610181	107.0823240341	0	0
+PWY-5918: superpathway of heme b biosynthesis from glutamate|unclassified	0	0	0	0	30.5240579046	39.6573273146	28.9465823750	61.3665183618	0	0
+PWY-5920: superpathway of heme b biosynthesis from glycine	0	0	0	0	18.5157673483	19.8708142047	22.6689646125	24.2206424585	0	0
+PWY-5920: superpathway of heme b biosynthesis from glycine|unclassified	0	0	0	0	16.1811119894	18.1165209400	0	21.4711927637	0	0
+PWY-5941: glycogen degradation II	0	0	0	0	59.6138391521	65.0487276219	160.8981745942	161.8587036838	8.0613032642	8.1202432855
+PWY-5941: glycogen degradation II|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	6.4626177999	3.3453643335	9.9732728642	8.6080983725	0	0
+PWY-5941: glycogen degradation II|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	4.0171784577	6.5637353616	16.6036750936	14.9590910767	0	0
+PWY-5941: glycogen degradation II|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	13.9327023774	13.3428086083	38.9325830064	40.0748314459	0	0
+PWY-5941: glycogen degradation II|unclassified	0	0	0	0	30.5286083928	36.6840418745	92.1247240040	95.2220810987	0	0
+PWY-5973: cis-vaccenate biosynthesis	0	0	0	0	343.1054189800	373.3630020492	656.3679057674	614.0881917266	0	0
+PWY-5973: cis-vaccenate biosynthesis|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	2.7402406684	0	1.9233258967	0	0	0
+PWY-5973: cis-vaccenate biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	3.3565745404	0	1.8969960254	6.3740843976	0	0
+PWY-5973: cis-vaccenate biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	30.1563035955	32.6624990806	62.8592642054	56.4383865397	0	0
+PWY-5973: cis-vaccenate biosynthesis|unclassified	0	0	0	0	156.4860150498	222.4661975115	375.5348103464	355.6548867633	0	0
+PWY-5981: CDP-diacylglycerol biosynthesis III	0	0	0	0	66.1871166900	67.4638532713	123.5258016842	128.5565872354	0	0
+PWY-5981: CDP-diacylglycerol biosynthesis III|g__Shewanella.s__Shewanella_colwelliana	0	0	0	0	0	0	6.5921578551	0	0	0
+PWY-5981: CDP-diacylglycerol biosynthesis III|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	5.1206679449	6.0018388520	6.5473502965	10.1469655496	0	0
+PWY-5981: CDP-diacylglycerol biosynthesis III|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	4.6228969053	2.6997304953	7.7088595419	6.7084860509	0	0
+PWY-5981: CDP-diacylglycerol biosynthesis III|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	14.4298517750	11.8122787295	37.8040851445	33.2894060961	0	0
+PWY-5981: CDP-diacylglycerol biosynthesis III|unclassified	0	0	0	0	35.9169880208	28.4497986715	51.9224418066	48.7993282790	0	0
+PWY-5989: stearate biosynthesis II (bacteria and plants)	0	0	0	0	171.6305046437	190.5849791221	288.7533586453	245.4958557429	0	0
+PWY-5989: stearate biosynthesis II (bacteria and plants)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.5574132287	0	2.2456108892	0	0	0
+PWY-5989: stearate biosynthesis II (bacteria and plants)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	5.5581271044	0	6.6622490145	5.8955563203	0	0
+PWY-5989: stearate biosynthesis II (bacteria and plants)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	22.5761344846	21.9248532634	56.7739972095	49.5166117120	0	0
+PWY-5989: stearate biosynthesis II (bacteria and plants)|unclassified	0	0	0	0	82.1393600070	106.7787404248	134.2444721227	131.0763794616	0	0
+PWY-6121: 5-aminoimidazole ribonucleotide biosynthesis I	0	0	0	0	159.6602200865	182.1169675319	277.3755215336	290.5865066926	8.2647504490	0
+PWY-6121: 5-aminoimidazole ribonucleotide biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.0560099620	3.2155514015	1.7003343771	5.1082173550	0	0
+PWY-6121: 5-aminoimidazole ribonucleotide biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	10.6445476697	9.7412769527	13.5785908026	15.1474273475	0	0
+PWY-6121: 5-aminoimidazole ribonucleotide biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	14.9800957673	19.8582327656	41.1413167491	38.2844921090	0	0
+PWY-6121: 5-aminoimidazole ribonucleotide biosynthesis I|unclassified	0	0	0	0	115.9863655764	138.7650924826	196.6931541066	213.8334667829	0	0
+PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II	0	0	0	0	209.5067374168	238.6702958346	349.3856618280	343.3392262644	8.6976384456	7.0945000250
+PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	10.4473337684	3.6687937725	13.7849783917	6.0850534239	0	0
+PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	20.8850523817	15.3541762839	17.4094664512	17.6937737898	0	0
+PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	18.7745722313	22.6123312371	43.8470923545	39.6147823486	0	0
+PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II|unclassified	0	0	0	0	157.0478305699	183.6979698954	241.6800381426	236.2123042469	0	0
+PWY-6123: inosine-5'-phosphate biosynthesis I	0	0	0	0	1869.2079731047	1591.9111891659	1780.6049833567	1729.3295664520	0	9.8736415212
+PWY-6123: inosine-5'-phosphate biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	7.1883657349	7.9884040099	3.9279622476	10.2003581493	0	0
+PWY-6123: inosine-5'-phosphate biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	11.2354473719	10.3314738728	21.6777863999	25.2857509553	0	0
+PWY-6123: inosine-5'-phosphate biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	12.8720429771	15.3817589511	31.8645400922	33.7805779582	0	0
+PWY-6123: inosine-5'-phosphate biosynthesis I|unclassified	0	0	0	0	1812.7282808466	1546.5252988203	1707.2680539510	1654.1339037699	0	0
+PWY-6124: inosine-5'-phosphate biosynthesis II	0	0	0	0	1916.7088889506	1573.0933595038	1841.7585364098	1828.4979830320	0	0
+PWY-6124: inosine-5'-phosphate biosynthesis II|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	6.3086939500	7.0062919249	4.1998821720	2.3399318785	0	0
+PWY-6124: inosine-5'-phosphate biosynthesis II|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	7.8216374517	7.0332033737	8.8147752780	11.7153885850	0	0
+PWY-6124: inosine-5'-phosphate biosynthesis II|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	9.4598615418	11.5867342014	28.5483246380	34.1559551490	0	0
+PWY-6124: inosine-5'-phosphate biosynthesis II|unclassified	0	0	0	0	1874.7608847804	1531.2167372436	1781.8968368988	1765.3936282643	0	0
+PWY-6125: superpathway of guanosine nucleotides de novo biosynthesis II	0	0	0	0	261.7987116689	223.0457813759	269.7723504740	257.5787096315	10.1092273250	11.1719674942
+PWY-6125: superpathway of guanosine nucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	5.2604874038	4.0204945502	12.1517728451	12.9393475844	0	0
+PWY-6125: superpathway of guanosine nucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	9.2094997005	0	13.6617553060	8.8712258946	0	0
+PWY-6125: superpathway of guanosine nucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	15.2907047457	16.0478701951	11.9261637640	29.5516007653	0	0
+PWY-6125: superpathway of guanosine nucleotides de novo biosynthesis II|unclassified	0	0	0	0	165.7619889464	132.2518033900	179.8100680532	158.3769724241	0	0
+PWY-6126: superpathway of adenosine nucleotides de novo biosynthesis II	0	0	0	0	575.5171445973	591.9864563597	484.4761083046	423.0194787028	0	10.1155426184
+PWY-6126: superpathway of adenosine nucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	0	10.6508939157	11.4806608092	0	0
+PWY-6126: superpathway of adenosine nucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	8.4335330442	0	15.8344321650	14.5130669715	0	0
+PWY-6126: superpathway of adenosine nucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	0	14.6089447184	25.2687917982	25.2775464295	0	0
+PWY-6126: superpathway of adenosine nucleotides de novo biosynthesis II|unclassified	0	0	0	0	530.3254657811	546.3758889216	326.4727254499	269.9942650485	0	0
+PWY-6147: 6-hydroxymethyl-dihydropterin diphosphate biosynthesis I	0	0	0	0	108.8090118233	93.2755703983	143.7538563891	112.6128401450	0	0
+PWY-6147: 6-hydroxymethyl-dihydropterin diphosphate biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	5.2407698308	10.7792679281	0	0	0	0
+PWY-6147: 6-hydroxymethyl-dihydropterin diphosphate biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	7.3341978468	11.1292667249	0	0	0	0
+PWY-6147: 6-hydroxymethyl-dihydropterin diphosphate biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	26.5041171466	30.9779181136	69.9566123275	60.4081369432	0	0
+PWY-6147: 6-hydroxymethyl-dihydropterin diphosphate biosynthesis I|unclassified	0	0	0	0	30.3420708627	11.3058513933	36.8533288695	6.0521252085	0	0
+PWY-6151: S-adenosyl-L-methionine salvage I	0	0	0	0	123.4956721755	86.1459589415	168.2840315750	158.3610593892	8.5435857421	7.7986569536
+PWY-6151: S-adenosyl-L-methionine salvage I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	2.4618751282	3.2386915686	3.7749356979	3.6085695683	0	0
+PWY-6151: S-adenosyl-L-methionine salvage I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	9.9278063756	7.4510002713	12.3638735226	10.5468914480	0	0
+PWY-6151: S-adenosyl-L-methionine salvage I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	25.4149863407	25.1875407979	40.7864018337	49.4927647090	0	0
+PWY-6151: S-adenosyl-L-methionine salvage I|unclassified	0	0	0	0	70.2943034912	56.7710775210	105.0404670984	104.0591175068	7.4350790004	0
+PWY-6163: chorismate biosynthesis from 3-dehydroquinate	0	0	0	0	88.8645097790	89.3377669103	161.9383529511	156.9363878076	0	9.1811925513
+PWY-6163: chorismate biosynthesis from 3-dehydroquinate|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	4.2728955989	9.3763813388	3.8562780789	3.8192145059	0	0
+PWY-6163: chorismate biosynthesis from 3-dehydroquinate|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	4.0717927954	3.4168386810	6.4933097857	4.8407106484	0	0
+PWY-6163: chorismate biosynthesis from 3-dehydroquinate|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	15.4520647736	14.3326472675	38.0880174316	32.4111260439	0	0
+PWY-6163: chorismate biosynthesis from 3-dehydroquinate|unclassified	0	0	0	0	58.5116457505	58.2776008011	84.9415372910	84.6374181595	0	0
+PWY-6270: isoprene biosynthesis I	0	0	0	0	72.3437363567	59.8680513422	0	0	0	0
+PWY-6270: isoprene biosynthesis I|unclassified	0	0	0	0	44.9987629373	43.7609901033	0	0	0	0
+PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis	0	0	0	0	209.5067374168	238.6702958346	349.3856618280	343.3392262644	8.6976384456	7.0945000250
+PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	10.4473337684	3.6687937725	13.7849783917	6.0850534239	0	0
+PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	20.8850523817	15.3541762839	17.4094664512	17.6937737898	0	0
+PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	18.7745722313	22.6123312371	43.8470923545	39.6147823486	0	0
+PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis|unclassified	0	0	0	0	157.0478305699	183.6979698954	241.6800381426	236.2123042469	0	0
+PWY-6282: palmitoleate biosynthesis I (from (5Z)-dodec-5-enoate)	0	0	0	0	230.5368092799	246.7587126248	349.9089842710	291.0814453413	0	0
+PWY-6282: palmitoleate biosynthesis I (from (5Z)-dodec-5-enoate)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.4416688731	0	2.1971419102	0	0	0
+PWY-6282: palmitoleate biosynthesis I (from (5Z)-dodec-5-enoate)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	8.3474117114	0	7.2240427702	6.7760182640	0	0
+PWY-6282: palmitoleate biosynthesis I (from (5Z)-dodec-5-enoate)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	21.9695348510	21.9178803832	55.7361431465	47.3647798883	0	0
+PWY-6282: palmitoleate biosynthesis I (from (5Z)-dodec-5-enoate)|unclassified	0	0	0	0	125.7486587260	133.8844622829	196.9426622738	183.0370173525	0	0
+PWY-6305: superpathway of putrescine biosynthesis	0	0	0	0	10.3246081784	15.3620485152	0	0	0	0
+PWY-6305: superpathway of putrescine biosynthesis|g__Aliivibrio.s__Aliivibrio_sifiae	0	0	0	0	4.1069026322	0	0	0	0	0
+PWY-6317: D-galactose degradation I (Leloir pathway)	0	0	0	0	26.0537822398	25.4236919288	84.5529765648	73.1557427075	0	0
+PWY-6317: D-galactose degradation I (Leloir pathway)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	0	0	5.3391583037	0	0
+PWY-6317: D-galactose degradation I (Leloir pathway)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	0	0	2.9810801754	0	0
+PWY-6317: D-galactose degradation I (Leloir pathway)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	4.3232368747	0	16.7620314896	12.5157732472	0	0
+PWY-6317: D-galactose degradation I (Leloir pathway)|unclassified	0	0	0	0	12.0202939762	5.2959633146	58.8134307907	52.4979896470	0	0
+PWY-6385: peptidoglycan biosynthesis III (mycobacteria)	0	0	0	0	85.2937097312	90.1436078325	137.6803005541	132.6310291218	7.0617483510	0
+PWY-6385: peptidoglycan biosynthesis III (mycobacteria)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	4.6256069554	4.3402538583	4.4101375912	2.8770227251	0	0
+PWY-6385: peptidoglycan biosynthesis III (mycobacteria)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	5.3228071823	5.7672609196	4.6958989543	3.8146445666	0	0
+PWY-6385: peptidoglycan biosynthesis III (mycobacteria)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	13.2282585235	11.6891603915	29.7806047781	25.9697917752	0	0
+PWY-6385: peptidoglycan biosynthesis III (mycobacteria)|unclassified	0	0	0	0	39.0144341415	42.4218953436	73.9152636142	70.6062305520	0	0
+PWY-6386: UDP-N-acetylmuramoyl-pentapeptide biosynthesis II (lysine-containing)	0	0	0	0	65.6129134205	68.8602647534	113.7708657301	109.7824007514	0	0
+PWY-6386: UDP-N-acetylmuramoyl-pentapeptide biosynthesis II (lysine-containing)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	5.1148459009	4.7177637088	0	0	0	0
+PWY-6386: UDP-N-acetylmuramoyl-pentapeptide biosynthesis II (lysine-containing)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	10.3069137954	11.0567648376	27.0298273444	23.7265178951	0	0
+PWY-6386: UDP-N-acetylmuramoyl-pentapeptide biosynthesis II (lysine-containing)|unclassified	0	0	0	0	28.3978449364	28.4089619587	57.2813275531	56.0218216988	0	0
+PWY-6387: UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)	0	0	0	0	75.8163496090	80.9654196897	125.3205196566	121.0991424227	6.2946616859	0
+PWY-6387: UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	4.0958952161	4.1083803468	4.1321373997	2.4984472543	0	0
+PWY-6387: UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	7.0282497727	6.3622066304	4.2459289602	3.4072027215	0	0
+PWY-6387: UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	12.7946943619	10.3966504369	26.7128628859	23.1929297947	0	0
+PWY-6387: UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)|unclassified	0	0	0	0	33.2267261979	36.6571457848	65.6443446377	62.6022198361	0	0
+PWY-6507: 4-deoxy-L-threo-hex-4-enopyranuronate degradation	0	0	0	0	47.4907527723	46.5824389292	53.5317007320	53.1440924992	0	0
+PWY-6507: 4-deoxy-L-threo-hex-4-enopyranuronate degradation|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	0	9.7622853068	0	0	0	0
+PWY-6507: 4-deoxy-L-threo-hex-4-enopyranuronate degradation|unclassified	0	0	0	0	19.4176604131	0	0	0	0	0
+PWY-6519: 8-amino-7-oxononanoate biosynthesis I	0	0	0	0	103.0874209787	117.9894617244	176.6757744706	182.4716293421	0	0
+PWY-6519: 8-amino-7-oxononanoate biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	2.8377858416	0	3.2115751561	0	0	0
+PWY-6519: 8-amino-7-oxononanoate biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	8.3093915531	0	7.6000002606	7.7404707300	0	0
+PWY-6519: 8-amino-7-oxononanoate biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	17.9979027359	13.2218888514	36.7553189447	32.1526884566	0	0
+PWY-6519: 8-amino-7-oxononanoate biosynthesis I|unclassified	0	0	0	0	54.4245636053	79.9814239185	86.8084440916	112.9755846236	0	0
+PWY-6527: stachyose degradation	0	0	0	0	20.8136726524	25.2563858822	17.6342621384	16.1897944558	0	0
+PWY-6527: stachyose degradation|g__Aliivibrio.s__Aliivibrio_sifiae	0	0	0	0	0	6.1794859791	0	0	0	0
+PWY-6527: stachyose degradation|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.3300525101	3.9737274123	3.5948772998	0	0	0
+PWY-6527: stachyose degradation|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	2.1809556549	0	6.3678131782	4.7164763364	0	0
+PWY-6527: stachyose degradation|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	3.2260046700	2.4700110922	0	3.6283016646	0	0
+PWY-6549: L-glutamine biosynthesis III	0	0	0	0	0	7.7763957719	52.6982507752	51.9945022662	0	0
+PWY-6549: L-glutamine biosynthesis III|unclassified	0	0	0	0	0	7.6617659595	48.8222619402	48.2114394080	0	0
+PWY-6562: norspermidine biosynthesis	0	0	0	0	31.1439341646	34.3593030016	74.3366615201	73.8398993786	0	0
+PWY-6562: norspermidine biosynthesis|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	8.5013828816	6.5690203615	12.0364254303	7.9639014095	0	0
+PWY-6562: norspermidine biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	6.4168283008	9.2235906375	11.4495413781	7.0014862879	0	0
+PWY-6562: norspermidine biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	4.8463782456	7.0392383889	13.3769110795	11.0333910571	0	0
+PWY-6565: superpathway of polyamine biosynthesis III	0	0	0	0	36.9140880948	38.1142511429	85.7916412109	85.6384906812	0	0
+PWY-6565: superpathway of polyamine biosynthesis III|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	9.8967927341	7.6983840551	11.2915338421	10.6728767986	0	0
+PWY-6565: superpathway of polyamine biosynthesis III|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	6.4954143699	9.2847638654	12.0007462997	7.0211774876	0	0
+PWY-6565: superpathway of polyamine biosynthesis III|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	6.1103477826	8.1934614901	17.7763553999	13.8450053290	0	0
+PWY-6588: pyruvate fermentation to acetone	0	0	0	0	55.5738621948	34.7180809742	56.2828046331	0	0	0
+PWY-6588: pyruvate fermentation to acetone|unclassified	0	0	0	0	55.5738621948	34.7180809742	56.2828046331	0	0	0
+PWY-6608: guanosine nucleotides degradation III	0	0	0	0	0	0	22.7758320413	18.0768719865	0	0
+PWY-6608: guanosine nucleotides degradation III|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	0	4.2732951140	0	0	0
+PWY-6608: guanosine nucleotides degradation III|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	0	7.1645518177	10.6376417797	0	0
+PWY-6608: guanosine nucleotides degradation III|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	0	0	9.3169855793	6.4515046738	0	0
+PWY-6609: adenine and adenosine salvage III	0	0	0	0	425.3326811593	457.0896064100	500.0443232522	493.7702807032	7.5807164433	18.4485777803
+PWY-6609: adenine and adenosine salvage III|g__Photobacterium.s__Photobacterium_sanguinicancri	0	0	0	0	0	0	0	6.1443932412	0	0
+PWY-6609: adenine and adenosine salvage III|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	8.3939117248	12.8506570582	8.2437323505	11.8999406400	0	0
+PWY-6609: adenine and adenosine salvage III|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	15.5570807596	9.2922914796	21.9699949846	5.0391390101	0	0
+PWY-6609: adenine and adenosine salvage III|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	22.0859674929	19.8711215829	59.6421099167	67.4310192162	0	0
+PWY-6609: adenine and adenosine salvage III|unclassified	0	0	0	0	370.6205260576	402.4821607057	395.1941332123	379.4671572036	6.5268310200	12.9793423659
+PWY-6612: superpathway of tetrahydrofolate biosynthesis	0	0	0	0	0	0	19.6893078260	0	0	0
+PWY-6612: superpathway of tetrahydrofolate biosynthesis|unclassified	0	0	0	0	0	0	17.4755480432	0	0	0
+PWY-6628: superpathway of L-phenylalanine biosynthesis	0	0	0	0	63.6712212555	65.7207066228	102.5677763994	104.4188824690	0	0
+PWY-6628: superpathway of L-phenylalanine biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	14.9030046568	14.6217448087	37.3497308660	26.7442414785	0	0
+PWY-6628: superpathway of L-phenylalanine biosynthesis|unclassified	0	0	0	0	32.5465888645	22.0606654662	0	18.8375515158	0	0
+PWY-6629: superpathway of L-tryptophan biosynthesis	0	0	0	0	73.4144360566	67.4323633860	125.6151097808	106.7300577666	0	0
+PWY-6629: superpathway of L-tryptophan biosynthesis|unclassified	0	0	0	0	51.0078719132	29.8782254781	79.6388366041	71.1298717656	0	0
+PWY-6630: superpathway of L-tyrosine biosynthesis	0	0	0	0	27.4773099974	43.6466225134	0	0	0	0
+PWY-6630: superpathway of L-tyrosine biosynthesis|unclassified	0	0	0	0	22.9072915684	29.0141497963	0	0	0	0
+PWY-6700: queuosine biosynthesis I (de novo)	0	0	0	0	389.7491641307	399.3063659860	344.5250171222	355.0419022270	0	6.1240618595
+PWY-6700: queuosine biosynthesis I (de novo)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	7.8231229162	4.9287097342	8.0213903743	8.8718844236	0	0
+PWY-6700: queuosine biosynthesis I (de novo)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	5.7566273596	1.3534713464	5.0481375978	4.2072575192	0	0
+PWY-6700: queuosine biosynthesis I (de novo)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	12.0765255136	10.9881575368	32.7972218111	35.7587132767	0	0
+PWY-6700: queuosine biosynthesis I (de novo)|unclassified	0	0	0	0	341.8330237751	352.5176462694	247.0427912305	255.4486076694	0	0
+PWY-6703: preQ0 biosynthesis	0	0	0	0	157.9292995350	138.5957271787	182.8623451486	177.2922131182	8.6312746397	0
+PWY-6703: preQ0 biosynthesis|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	4.5129748026	0	0	0	0	0
+PWY-6703: preQ0 biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	7.1887088513	0	19.7240204817	18.8945115307	0	0
+PWY-6703: preQ0 biosynthesis|unclassified	0	0	0	0	139.7909310641	127.1200982852	138.9506930600	153.0566142272	0	0
+PWY-6731: starch degradation III	0	0	0	0	12.5151736110	11.5074098070	19.4838091815	16.7341006500	0	0
+PWY-6731: starch degradation III|unclassified	0	0	0	0	11.8284977867	10.9982896696	18.5306403774	16.0598039336	0	0
+PWY-6749: CMP-legionaminate biosynthesis I	0	0	0	0	0	0	10.6034983855	0	0	0
+PWY-6749: CMP-legionaminate biosynthesis I|unclassified	0	0	0	0	0	0	10.5700086057	0	0	0
+PWY-6803: phosphatidylcholine acyl editing	0	0	0	0	0	10.6025858113	0	9.2884012183	0	0
+PWY-6803: phosphatidylcholine acyl editing|unclassified	0	0	0	0	0	10.2511824392	0	8.9506198016	0	0
+PWY-6823: molybdopterin biosynthesis	0	0	0	0	68.1395679758	74.5839714151	171.0593035456	163.8455849485	0	0
+PWY-6823: molybdopterin biosynthesis|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	2.2317277292	2.2045855379	6.1046511628	0	0	0
+PWY-6823: molybdopterin biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	0	7.2510617981	15.3485397570	12.8529917146	0	0
+PWY-6823: molybdopterin biosynthesis|unclassified	0	0	0	0	44.8475318191	47.8869056198	98.8726381509	118.1865804607	0	0
+PWY-6859: all-trans-farnesol biosynthesis	0	0	0	0	21.5522455174	17.8044086715	0	0	0	0
+PWY-6859: all-trans-farnesol biosynthesis|unclassified	0	0	0	0	15.7343845755	17.8044086715	0	0	0	0
+PWY-6892: thiazole component of thiamine diphosphate biosynthesis I	0	0	0	0	188.5492456760	200.9160277164	190.1836053585	155.0582739629	6.8849863226	7.8047334368
+PWY-6892: thiazole component of thiamine diphosphate biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	11.3171810844	9.6662239472	14.6437297758	14.7453893585	0	0
+PWY-6892: thiazole component of thiamine diphosphate biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	2.1690235181	3.9503967304	6.8085339411	0	0	0
+PWY-6892: thiazole component of thiamine diphosphate biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	14.4114735068	16.2945703148	29.7017681595	32.2607232404	0	0
+PWY-6892: thiazole component of thiamine diphosphate biosynthesis I|unclassified	0	0	0	0	122.0236397554	129.8571873688	73.4589783032	0	0	0
+PWY-6895: superpathway of thiamine diphosphate biosynthesis II	0	0	0	0	32.6500210626	33.2780087547	97.2020598302	77.5429149275	0	0
+PWY-6897: thiamine diphosphate salvage II	0	0	0	0	22.4858072615	22.0089920535	65.4881823899	50.7075660591	0	0
+PWY-6897: thiamine diphosphate salvage II|unclassified	0	0	0	0	19.5243153408	18.8576935853	39.1382542449	28.4755809180	0	0
+PWY-6902: chitin degradation II (Vibrio)	0	0	0	0	13.6776546505	11.2637171138	13.6942195877	0	0	0
+PWY-6902: chitin degradation II (Vibrio)|unclassified	0	0	0	0	11.0174623757	9.6742087228	13.2401270293	0	0	0
+PWY-6906: chitin derivatives degradation	0	0	0	0	55.5989014816	53.4079370386	62.0421802496	66.0965217457	10.3894601690	0
+PWY-6906: chitin derivatives degradation|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	2.8818443804	3.4168564920	0	0	0	0
+PWY-6906: chitin derivatives degradation|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	5.3229240596	0	6.2020082693	4.3227665706	0	0
+PWY-6906: chitin derivatives degradation|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	19.9432382161	19.3092637305	34.1506099500	35.0112682420	0	0
+PWY-6906: chitin derivatives degradation|unclassified	0	0	0	0	15.5943980932	20.3832157843	0	0	10.3894601690	0
+PWY-6936: seleno-amino acid biosynthesis (plants)	0	0	0	0	69.7095639544	73.4911125095	125.5255061926	117.0944186240	0	0
+PWY-6936: seleno-amino acid biosynthesis (plants)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	2.9589446431	0	3.2733224223	3.6506818952	0	0
+PWY-6936: seleno-amino acid biosynthesis (plants)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	3.6631008130	2.4254566132	6.1369846749	7.7249848883	0	0
+PWY-6936: seleno-amino acid biosynthesis (plants)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	15.1397773302	11.8971109076	32.7076141428	30.8900106043	0	0
+PWY-6936: seleno-amino acid biosynthesis (plants)|unclassified	0	0	0	0	18.0462708332	18.7833111002	55.2917647618	54.8767114193	0	0
+PWY-6969: TCA cycle V (2-oxoglutarate synthase)	0	0	0	0	576.7680337835	616.1916943115	450.2725430752	455.2057754430	8.4142826206	0
+PWY-6969: TCA cycle V (2-oxoglutarate synthase)|unclassified	0	0	0	0	536.4033749767	577.4924430823	387.0563098951	386.6900219103	0	0
+PWY-702: L-methionine biosynthesis II	0	0	0	0	62.0022391172	0	20.8312092689	103.9599543322	0	0
+PWY-702: L-methionine biosynthesis II|unclassified	0	0	0	0	26.9165561181	0	17.4318436648	53.3355544569	0	0
+PWY-7111: pyruvate fermentation to isobutanol (engineered)	0	0	0	0	184.9036227009	211.3512275667	377.2219660909	386.6255047596	8.4975728657	7.9081904616
+PWY-7111: pyruvate fermentation to isobutanol (engineered)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	6.8572328933	6.8675913704	10.2807052773	4.3867452658	0	0
+PWY-7111: pyruvate fermentation to isobutanol (engineered)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	9.7792566401	5.2759437270	17.2350903070	15.2443692939	0	0
+PWY-7111: pyruvate fermentation to isobutanol (engineered)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	13.2218634736	13.1258358530	35.4089703185	41.1135178914	0	6.2476023913
+PWY-7111: pyruvate fermentation to isobutanol (engineered)|unclassified	0	0	0	0	120.6722402455	137.5554678849	295.4406813119	296.8474988981	0	0
+PWY-7115: C4 photosynthetic carbon assimilation cycle, NAD-ME type	0	0	0	0	44.4243428180	47.1867737797	74.8640325458	96.1080795553	0	0
+PWY-7115: C4 photosynthetic carbon assimilation cycle, NAD-ME type|unclassified	0	0	0	0	38.4251339867	37.4348123395	65.8111755275	77.0526666871	0	0
+PWY-7117: C4 photosynthetic carbon assimilation cycle, PEPCK type	0	0	0	0	95.5524259929	83.9066029001	165.1950882738	146.2611525410	0	0
+PWY-7117: C4 photosynthetic carbon assimilation cycle, PEPCK type|unclassified	0	0	0	0	52.5765630311	45.1429275705	94.9383973726	74.2804751850	0	0
+PWY-7118: chitin deacetylation	0	0	0	0	98.9406490938	96.2664427565	180.4836744864	177.3560821837	0	0
+PWY-7118: chitin deacetylation|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	5.0705159788	7.7366544009	4.4174021202	2.3923888962	0	0
+PWY-7118: chitin deacetylation|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	6.3389815216	9.3207452249	11.1911136318	13.2924659451	0	0
+PWY-7118: chitin deacetylation|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	14.2633674147	10.7277268715	26.5054804025	24.4068048239	0	0
+PWY-7118: chitin deacetylation|unclassified	0	0	0	0	53.7596501976	53.8710838107	124.9682470844	122.4132639101	0	0
+PWY-7184: pyrimidine deoxyribonucleotides de novo biosynthesis I	0	0	0	0	0	0	26.0862660312	25.7817496026	0	0
+PWY-7185: UTP and CTP dephosphorylation I	0	0	0	0	0	0	18.0987727246	18.1340938142	0	0
+PWY-7185: UTP and CTP dephosphorylation I|g__Shewanella.s__Shewanella_colwelliana	0	0	0	0	0	0	0	6.4325917984	0	0
+PWY-7197: pyrimidine deoxyribonucleotide phosphorylation	0	0	0	0	74.7849152583	89.4746255604	172.2073214120	146.1419585220	8.5898353615	9.5693779904
+PWY-7197: pyrimidine deoxyribonucleotide phosphorylation|g__Shewanella.s__Shewanella_colwelliana	0	0	0	0	0	0	13.2085855806	0	0	0
+PWY-7197: pyrimidine deoxyribonucleotide phosphorylation|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.9241334205	3.6363636364	3.7617554859	6.6844919786	0	0
+PWY-7197: pyrimidine deoxyribonucleotide phosphorylation|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	7.6414260811	0	10.2924712765	9.2449922958	2.5974025974	2.5974025974
+PWY-7197: pyrimidine deoxyribonucleotide phosphorylation|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	12.3329471292	15.5844155844	35.5555555556	31.7792168362	5.9288537549	6.6844919786
+PWY-7197: pyrimidine deoxyribonucleotide phosphorylation|unclassified	0	0	0	0	40.1537481952	46.2014253863	103.8080109059	89.2562403935	0	0
+PWY-7198: pyrimidine deoxyribonucleotides de novo biosynthesis IV	0	0	0	0	0	0	20.6292591181	20.4453578244	0	0
+PWY-7199: pyrimidine deoxyribonucleosides salvage	0	0	0	0	49.4767426817	76.1823149688	135.7640106705	151.1824191332	0	0
+PWY-7199: pyrimidine deoxyribonucleosides salvage|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	8.7809450998	6.2625032617	7.1137458318	5.8502172323	0	0
+PWY-7199: pyrimidine deoxyribonucleosides salvage|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	4.5181142666	5.3109094933	15.1163789401	2.2327735744	0	0
+PWY-7199: pyrimidine deoxyribonucleosides salvage|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	7.5123210578	8.9572039302	16.8861362815	22.6364983148	0	0
+PWY-7199: pyrimidine deoxyribonucleosides salvage|unclassified	0	0	0	0	11.7077610799	42.3126553923	73.6885790823	101.3857922481	0	0
+PWY-7204: pyridoxal 5'-phosphate salvage II (plants)	0	0	0	0	0	29.0737970481	33.0966758501	37.3590435708	0	0
+PWY-7204: pyridoxal 5'-phosphate salvage II (plants)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	3.6658011303	0	5.3268149244	0	0
+PWY-7204: pyridoxal 5'-phosphate salvage II (plants)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	4.9551967626	0	9.2516447368	0	0
+PWY-7208: superpathway of pyrimidine nucleobases salvage	0	0	0	0	229.6212187594	287.6261473628	301.4141328520	265.2407868306	0	0
+PWY-7208: superpathway of pyrimidine nucleobases salvage|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.0729518776	5.4812040378	9.5717257274	11.5058818862	0	0
+PWY-7208: superpathway of pyrimidine nucleobases salvage|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	3.4999772137	0	8.1959178285	10.8277189605	0	0
+PWY-7208: superpathway of pyrimidine nucleobases salvage|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	6.8180811971	15.1143567004	38.7645450539	32.9469677714	0	0
+PWY-7208: superpathway of pyrimidine nucleobases salvage|unclassified	0	0	0	0	175.4379715968	228.7284606872	195.7660454496	163.8300127765	0	0
+PWY-7210: pyrimidine deoxyribonucleotides biosynthesis from CTP	0	0	0	0	0	0	28.0952796272	27.6151359231	0	0
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II	0	0	0	0	426.0334622213	427.4277524766	286.0154260738	238.5399459363	15.0912378760	8.5100634878
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.8197097021	2.6325026325	13.7113165872	9.2606883778	0	0
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	8.1710936214	0	10.3677775427	11.6570873472	3.3492822967	1.2396694215
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	24.9601627648	22.3373622999	46.0664619546	38.8657961233	4.2550317439	7.2662683675
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II|unclassified	0	0	0	0	380.8810577363	397.3544566058	175.6445099860	139.0949750636	0	0
+PWY-7221: guanosine ribonucleotides de novo biosynthesis	0	0	0	0	308.7670325159	313.6002045663	320.4882084249	283.1713898618	10.3010961581	14.8433779171
+PWY-7221: guanosine ribonucleotides de novo biosynthesis|g__Aliivibrio.s__Aliivibrio_sifiae	0	0	0	0	9.8558540211	9.4541361846	0	0	0	0
+PWY-7221: guanosine ribonucleotides de novo biosynthesis|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	10.3249661362	8.3284084949	21.8348484704	21.4565747925	0	0
+PWY-7221: guanosine ribonucleotides de novo biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	12.9014340385	13.7474267564	19.2497300650	16.1694267102	0	0
+PWY-7221: guanosine ribonucleotides de novo biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	15.0481715365	15.2002955613	40.4770148165	33.9890072942	0	0
+PWY-7221: guanosine ribonucleotides de novo biosynthesis|unclassified	0	0	0	0	233.7794194841	255.7184592005	203.4808526400	196.8397722367	0	12.7722989110
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II	0	0	0	0	426.0334622213	427.4277524766	286.0154260738	238.5399459363	15.0912378760	8.5100634878
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.8197097021	2.6325026325	13.7113165872	9.2606883778	0	0
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	8.1710936214	0	10.3677775427	11.6570873472	3.3492822967	1.2396694215
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	24.9601627648	22.3373622999	46.0664619546	38.8657961233	4.2550317439	7.2662683675
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II|unclassified	0	0	0	0	380.8810577363	397.3544566058	175.6445099860	139.0949750636	0	0
+PWY-7228: superpathway of guanosine nucleotides de novo biosynthesis I	0	0	0	0	354.1384797400	359.4054289446	330.2833084927	281.5872193641	11.6369495345	14.6874835356
+PWY-7228: superpathway of guanosine nucleotides de novo biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	5.7434120576	5.1130001125	17.1727493338	16.5723861490	0	0
+PWY-7228: superpathway of guanosine nucleotides de novo biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	10.4023444226	0	14.5036888127	14.6555477348	0	0
+PWY-7228: superpathway of guanosine nucleotides de novo biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	17.3838768333	17.1531372309	43.4956539829	36.7881440645	0	0
+PWY-7228: superpathway of guanosine nucleotides de novo biosynthesis I|unclassified	0	0	0	0	278.6476850511	302.0918730007	209.2020172907	177.1427943385	0	0
+PWY-7229: superpathway of adenosine nucleotides de novo biosynthesis I	0	0	0	0	658.6857785888	686.1055822560	622.0893965389	561.8331314244	0	11.1198457801
+PWY-7229: superpathway of adenosine nucleotides de novo biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	0	10.4958138580	12.5958861588	0	0
+PWY-7229: superpathway of adenosine nucleotides de novo biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	8.6127096593	0	17.3881684438	15.5042513060	0	0
+PWY-7229: superpathway of adenosine nucleotides de novo biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	0	13.9052458761	23.9023298102	24.4750276232	0	0
+PWY-7229: superpathway of adenosine nucleotides de novo biosynthesis I|unclassified	0	0	0	0	615.6758397969	632.8404170586	448.3001430633	384.6372844303	0	0
+PWY-7234: inosine-5'-phosphate biosynthesis III	0	0	0	0	140.1235306088	127.7369987278	306.9031410680	270.4016682946	0	0
+PWY-7234: inosine-5'-phosphate biosynthesis III|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	5.0213258404	4.1537414377	2.9970079679	2.5991663526	0	0
+PWY-7234: inosine-5'-phosphate biosynthesis III|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	8.0448944935	6.9350703730	9.2735785036	12.5316579531	0	0
+PWY-7234: inosine-5'-phosphate biosynthesis III|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	11.0222131015	11.7295172646	28.1124165667	29.6766838051	0	0
+PWY-7234: inosine-5'-phosphate biosynthesis III|unclassified	0	0	0	0	60.6073697773	60.0603158183	70.2468652709	59.6121683343	0	0
+PWY-7238: sucrose biosynthesis II	0	0	0	0	51.4106268438	60.4811187822	160.7911273466	160.2320704158	9.3023329532	9.8453706755
+PWY-7238: sucrose biosynthesis II|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	9.9285985463	8.7433509228	12.0422808507	10.0221423402	0	0
+PWY-7238: sucrose biosynthesis II|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	3.1441218528	6.5340296360	16.1173896960	13.8343835044	0	0
+PWY-7238: sucrose biosynthesis II|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	11.7892494427	12.0973900422	36.9585832856	38.0044717309	0	0
+PWY-7238: sucrose biosynthesis II|unclassified	0	0	0	0	25.7831986818	32.9581977636	94.8870440621	97.8740814278	0	0
+PWY-7242: D-fructuronate degradation	0	0	0	0	0	10.8962737507	12.5310485647	23.5061618754	0	0
+PWY-724: superpathway of L-lysine, L-threonine and L-methionine biosynthesis II	0	0	0	0	101.4622728161	84.6173144570	160.6407137280	151.4603206577	0	0
+PWY-724: superpathway of L-lysine, L-threonine and L-methionine biosynthesis II|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	6.9478580669	2.4240959434	0	0	0
+PWY-724: superpathway of L-lysine, L-threonine and L-methionine biosynthesis II|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	4.5523179608	6.8322029569	0	4.9066715376	0	0
+PWY-724: superpathway of L-lysine, L-threonine and L-methionine biosynthesis II|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	9.0335243255	10.6642109754	31.5623361116	26.7019026858	0	0
+PWY-724: superpathway of L-lysine, L-threonine and L-methionine biosynthesis II|unclassified	0	0	0	0	64.2029023369	45.9574438401	95.4672323200	84.1262521333	0	0
+PWY-7254: TCA cycle VII (acetate-producers)	0	0	0	0	0	10.9435631514	28.4421287101	21.9351944428	0	0
+PWY-7254: TCA cycle VII (acetate-producers)|unclassified	0	0	0	0	0	10.9348388732	28.2512520603	21.8110781574	0	0
+PWY-7268: cytosolic NADPH production (yeast)	0	0	0	0	7.2639596892	7.9534696174	0	0	0	0
+PWY-7268: cytosolic NADPH production (yeast)|unclassified	0	0	0	0	7.2401017138	7.9216250382	0	0	0	0
+PWY-7269: mitochondrial NADPH production (yeast)	0	0	0	0	4.8867496104	5.3487188312	0	0	0	0
+PWY-7269: mitochondrial NADPH production (yeast)|unclassified	0	0	0	0	4.8753930745	5.3315214296	0	0	0	0
+PWY-7282: 4-amino-2-methyl-5-diphosphomethylpyrimidine biosynthesis II	0	0	0	0	0	14.2763786798	25.7534754118	25.1517942274	0	0
+PWY-7282: 4-amino-2-methyl-5-diphosphomethylpyrimidine biosynthesis II|unclassified	0	0	0	0	0	0	19.6342763914	0	0	0
+PWY-7323: superpathway of GDP-mannose-derived O-antigen building blocks biosynthesis	0	0	0	0	0	30.9994185038	45.6804883368	52.2867475577	0	0
+PWY-7323: superpathway of GDP-mannose-derived O-antigen building blocks biosynthesis|unclassified	0	0	0	0	0	10.7927211096	36.5850034137	40.9664014170	0	0
+PWY-7356: thiamine diphosphate salvage IV (yeast)	0	0	0	0	9.5273015993	10.7898333879	34.8055102474	18.3197829819	0	0
+PWY-7356: thiamine diphosphate salvage IV (yeast)|unclassified	0	0	0	0	7.1946806733	9.4738774304	29.0805724129	14.3660770552	0	0
+PWY-7357: thiamine phosphate formation from pyrithiamine and oxythiamine (yeast)	0	0	0	0	18.9374962939	18.1598892445	53.7301587744	42.3683130842	0	0
+PWY-7357: thiamine phosphate formation from pyrithiamine and oxythiamine (yeast)|unclassified	0	0	0	0	15.7052077305	14.6959845025	31.2128597446	23.1933057441	0	0
+PWY-7392: taxadiene biosynthesis (engineered)	0	0	0	0	23.5523275011	30.3269898153	0	0	0	0
+PWY-7392: taxadiene biosynthesis (engineered)|unclassified	0	0	0	0	0	26.9741015386	0	0	0	0
+PWY-7400: L-arginine biosynthesis IV (archaebacteria)	0	0	0	0	144.2017507280	141.8891114509	247.2350172439	240.7951612779	9.8616562584	0
+PWY-7400: L-arginine biosynthesis IV (archaebacteria)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	4.0264342523	6.5104337042	0	0	0
+PWY-7400: L-arginine biosynthesis IV (archaebacteria)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	6.5406879775	6.0224535885	0	15.9496174055	0	0
+PWY-7400: L-arginine biosynthesis IV (archaebacteria)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	17.4237162082	17.8019379250	31.1431277884	30.0163152044	0	0
+PWY-7400: L-arginine biosynthesis IV (archaebacteria)|unclassified	0	0	0	0	95.2769863927	71.0681722028	157.3098687544	159.5537586082	8.0298587476	0
+PWY-7560: methylerythritol phosphate pathway II	0	0	0	0	65.6641065994	53.9615642088	108.6583900921	37.4733516934	0	0
+PWY-7560: methylerythritol phosphate pathway II|unclassified	0	0	0	0	40.4147730907	39.2575231942	87.0388031051	34.4101602673	0	0
+PWY-7663: gondoate biosynthesis (anaerobic)	0	0	0	0	283.8692355056	309.0757011195	557.6025540719	528.6892756366	0	12.2429552598
+PWY-7663: gondoate biosynthesis (anaerobic)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	4.5191009033	1.7256220489	5.1872915911	1.7778533893	0	0
+PWY-7663: gondoate biosynthesis (anaerobic)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	10.5141107920	14.2466124562	14.0829692659	11.7446082613	0	0
+PWY-7663: gondoate biosynthesis (anaerobic)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	32.7559311948	34.4764237984	80.7628541956	61.5005671869	0	0
+PWY-7663: gondoate biosynthesis (anaerobic)|unclassified	0	0	0	0	156.7036127361	181.6856820894	311.0558625696	297.2117045103	0	6.2950608185
+PWY-7664: oleate biosynthesis IV (anaerobic)	0	0	0	0	248.7617941291	268.5169339973	382.1798359278	320.8351098810	0	0
+PWY-7664: oleate biosynthesis IV (anaerobic)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.6202443821	0	2.3643273194	0	0	0
+PWY-7664: oleate biosynthesis IV (anaerobic)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	8.1358161172	0	6.9280874911	6.5288748078	0	0
+PWY-7664: oleate biosynthesis IV (anaerobic)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	24.6273579830	25.6588221078	59.0539480573	48.5947211052	0	0
+PWY-7664: oleate biosynthesis IV (anaerobic)|unclassified	0	0	0	0	137.6176995483	147.7833205162	219.5086844476	202.8617587753	0	0
+PWY-7761: NAD salvage pathway II (PNC IV cycle)	0	0	0	0	16.7359061605	25.8079505063	0	11.1420994530	0	0
+PWY-7761: NAD salvage pathway II (PNC IV cycle)|unclassified	0	0	0	0	0	0	0	10.8765701802	0	0
+PWY-7790: UMP biosynthesis II	0	0	0	0	463.9410756806	430.4004049833	295.1435373040	350.4081951771	0	0
+PWY-7790: UMP biosynthesis II|g__Shewanella.s__Shewanella_colwelliana	0	0	0	0	0	0	0	7.8733530079	0	0
+PWY-7790: UMP biosynthesis II|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	5.6576507966	0	0	0	0	0
+PWY-7790: UMP biosynthesis II|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	0	4.1581765091	0	0	0
+PWY-7790: UMP biosynthesis II|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	10.5049352871	0	8.4803064396	8.8237120026	0	0
+PWY-7790: UMP biosynthesis II|unclassified	0	0	0	0	415.9095291549	374.2136220456	210.5568568847	272.0430168925	0	0
+PWY-7791: UMP biosynthesis III	0	0	0	0	463.9410756806	430.4004049833	295.1435373040	350.4081951771	0	0
+PWY-7791: UMP biosynthesis III|g__Shewanella.s__Shewanella_colwelliana	0	0	0	0	0	0	0	7.8733530079	0	0
+PWY-7791: UMP biosynthesis III|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	5.6576507966	0	0	0	0	0
+PWY-7791: UMP biosynthesis III|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	0	4.1581765091	0	0	0
+PWY-7791: UMP biosynthesis III|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	10.5049352871	0	8.4803064396	8.8237120026	0	0
+PWY-7791: UMP biosynthesis III|unclassified	0	0	0	0	415.9095291549	374.2136220456	210.5568568847	272.0430168925	0	0
+PWY-7851: coenzyme A biosynthesis II (eukaryotic)	0	0	0	0	67.3939845846	68.2863294722	118.4133250411	125.6672134434	0	5.7694476454
+PWY-7851: coenzyme A biosynthesis II (eukaryotic)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	4.6926172747	0	0	0	0
+PWY-7851: coenzyme A biosynthesis II (eukaryotic)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	1.6732667745	0	0	0	0
+PWY-7851: coenzyme A biosynthesis II (eukaryotic)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	16.7666820030	12.5461304798	20.4231239629	14.7824052590	0	0
+PWY-7851: coenzyme A biosynthesis II (eukaryotic)|unclassified	0	0	0	0	39.8970629502	31.6493766563	75.7510030394	86.6745390775	0	0
+PWY-7858: (5Z)-dodecenoate biosynthesis II	0	0	0	0	163.3827392663	136.5829147004	240.9296062174	197.0419060897	0	0
+PWY-7858: (5Z)-dodecenoate biosynthesis II|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.0965669344	0	0	0	0	0
+PWY-7858: (5Z)-dodecenoate biosynthesis II|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	7.0617771355	0	0	0	0	0
+PWY-7858: (5Z)-dodecenoate biosynthesis II|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	21.3269863753	21.6326414469	47.3393678850	35.2451759330	0	0
+PWY-7858: (5Z)-dodecenoate biosynthesis II|unclassified	0	0	0	0	74.9374919102	51.0760609931	158.3145980569	141.8931140658	0	0
+PWY-7953: UDP-N-acetylmuramoyl-pentapeptide biosynthesis III (meso-diaminopimelate containing)	0	0	0	0	60.0477016373	62.4706423571	124.7232031561	111.1887977882	0	0
+PWY-7953: UDP-N-acetylmuramoyl-pentapeptide biosynthesis III (meso-diaminopimelate containing)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	6.6057026034	6.0803815266	0	3.0170364190	0	0
+PWY-7953: UDP-N-acetylmuramoyl-pentapeptide biosynthesis III (meso-diaminopimelate containing)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	8.3565750686	9.2187703705	23.9057590895	22.7114537812	0	0
+PWY-7953: UDP-N-acetylmuramoyl-pentapeptide biosynthesis III (meso-diaminopimelate containing)|unclassified	0	0	0	0	26.0983534460	25.0990576546	61.4622095667	53.2445597219	0	0
+PWY-7977: L-methionine biosynthesis IV	0	0	0	0	260.8518390612	278.4122269529	306.4278486554	282.9743568448	0	13.0689332525
+PWY-7977: L-methionine biosynthesis IV|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	6.1919385560	5.7546504488	4.6506697788	4.9028846386	0	0
+PWY-7977: L-methionine biosynthesis IV|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	2.1606218439	2.6334664528	3.7173720506	2.6638959473	0	0
+PWY-7977: L-methionine biosynthesis IV|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	17.5920401168	16.3275439100	37.7442615382	40.7366133514	0	0
+PWY-7977: L-methionine biosynthesis IV|unclassified	0	0	0	0	193.1158039723	212.8429676953	239.4793470368	219.0814506233	0	12.8784517415
+PWY-8073: lipid IVA biosynthesis (P. putida)	0	0	0	0	50.8078230829	46.4147920817	123.7257185996	117.4762675025	0	0
+PWY-8073: lipid IVA biosynthesis (P. putida)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	2.3542106038	1.7229159564	0	0	0	0
+PWY-8073: lipid IVA biosynthesis (P. putida)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	11.1729292926	13.8464156302	30.6597904702	30.5125758756	0	0
+PWY-8073: lipid IVA biosynthesis (P. putida)|unclassified	0	0	0	0	16.9924522285	17.4386024918	60.0685540116	57.1091386575	0	0
+PWY-8178: pentose phosphate pathway (non-oxidative branch) II	0	0	0	0	209.1692220830	187.7158958274	315.7637794466	314.6783413392	0	0
+PWY-8178: pentose phosphate pathway (non-oxidative branch) II|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	7.8547871845	8.2634868157	9.1791667426	11.2642261398	0	0
+PWY-8178: pentose phosphate pathway (non-oxidative branch) II|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	8.4286840977	4.8107471779	19.5899866975	0	0	0
+PWY-8178: pentose phosphate pathway (non-oxidative branch) II|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	28.1381021257	21.3985757570	57.5176014966	48.9075623858	0	0
+PWY-8178: pentose phosphate pathway (non-oxidative branch) II|unclassified	0	0	0	0	86.6465469386	78.1751461320	143.9688643996	118.6944472866	0	0
+PWY-8187: L-arginine degradation XIII (reductive Stickland reaction)	0	0	0	0	249.4200870520	214.3746535615	366.7925962721	356.1509424644	11.0974628565	12.5678168019
+PWY-8187: L-arginine degradation XIII (reductive Stickland reaction)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	5.3801392641	5.0606195579	16.9406416151	14.9620057374	0	0
+PWY-8187: L-arginine degradation XIII (reductive Stickland reaction)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	8.8850835794	7.2833376584	13.9018191335	10.1178354437	0	0
+PWY-8187: L-arginine degradation XIII (reductive Stickland reaction)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	20.2704824749	18.7086037691	23.9390110701	25.1359507827	0	0
+PWY-8187: L-arginine degradation XIII (reductive Stickland reaction)|unclassified	0	0	0	0	95.3557337938	96.4080518561	185.0164960735	198.2739246159	7.6751485899	9.5331022464
+PWY-821: superpathway of sulfur amino acid biosynthesis (Saccharomyces cerevisiae)	0	0	0	0	117.6696053926	115.3724782769	100.1375833341	117.4540617075	0	0
+PWY-821: superpathway of sulfur amino acid biosynthesis (Saccharomyces cerevisiae)|unclassified	0	0	0	0	53.3846427669	41.6379550218	66.8275792076	77.0188550190	0	0
+PWY-841: superpathway of purine nucleotides de novo biosynthesis I	0	0	0	0	147.5987586638	127.8829714668	326.3709575524	322.3710542832	0	0
+PWY-841: superpathway of purine nucleotides de novo biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	0	12.0657280498	11.5660318005	0	0
+PWY-841: superpathway of purine nucleotides de novo biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	0	13.8610434760	20.5598439005	30.2832802202	0	0
+PWY-841: superpathway of purine nucleotides de novo biosynthesis I|unclassified	0	0	0	0	131.1795688216	78.4552532285	211.2750616724	205.4798942622	0	0
+PWY-I9: L-cysteine biosynthesis VI (from L-methionine)	0	0	0	0	29.2461397728	0	19.0261788562	22.8073175284	0	7.9250753455
+PWY-I9: L-cysteine biosynthesis VI (from L-methionine)|unclassified	0	0	0	0	26.7179474717	0	18.4113709755	21.9523073095	0	0
+PWY0-1061: superpathway of L-alanine biosynthesis	0	0	0	0	72.5106585595	77.4722047181	144.8410790041	141.0719838566	8.4670842456	6.3542042605
+PWY0-1061: superpathway of L-alanine biosynthesis|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	5.1336746494	5.1579421647	13.9186144420	6.8085379544	0	0
+PWY0-1061: superpathway of L-alanine biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	3.9115688537	2.1685226743	2.4913096937	2.4895407150	0	0
+PWY0-1061: superpathway of L-alanine biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	9.2271894748	8.4277575833	29.4531045205	30.0241214917	0	0
+PWY0-1061: superpathway of L-alanine biosynthesis|unclassified	0	0	0	0	38.9737187347	42.9073766568	76.0288019640	75.5907579967	0	0
+PWY0-1241: ADP-L-glycero-&beta;-D-manno-heptose biosynthesis	0	0	0	0	87.0085665266	82.6201902441	154.8850291760	160.5563227975	0	0
+PWY0-1241: ADP-L-glycero-&beta;-D-manno-heptose biosynthesis|g__Aliivibrio.s__Aliivibrio_sifiae	0	0	0	0	6.5830950281	0	0	0	0	0
+PWY0-1241: ADP-L-glycero-&beta;-D-manno-heptose biosynthesis|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	6.6614094987	7.3200886798	3.1521318043	0	0	0
+PWY0-1241: ADP-L-glycero-&beta;-D-manno-heptose biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	0	0	3.9805448450	0	0
+PWY0-1241: ADP-L-glycero-&beta;-D-manno-heptose biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	13.4067493094	17.0236316731	40.7796043095	41.3995293022	0	0
+PWY0-1241: ADP-L-glycero-&beta;-D-manno-heptose biosynthesis|unclassified	0	0	0	0	55.7699972846	50.3003920648	99.9646528785	105.4375277835	0	0
+PWY0-1261: anhydromuropeptides recycling I	0	0	0	0	20.9799984810	0	0	0	0	0
+PWY0-1261: anhydromuropeptides recycling I|unclassified	0	0	0	0	17.6111121005	0	0	0	0	0
+PWY0-1296: purine ribonucleosides degradation	0	0	0	0	305.9976396581	324.6763856516	377.9584262354	343.8504530028	28.6724524411	16.8148710384
+PWY0-1296: purine ribonucleosides degradation|g__Aliivibrio.s__Aliivibrio_sifiae	0	0	0	0	0	13.1484364091	0	0	0	0
+PWY0-1296: purine ribonucleosides degradation|g__Shewanella.s__Shewanella_colwelliana	0	0	0	0	0	0	12.9248098207	7.7339520495	0	0
+PWY0-1296: purine ribonucleosides degradation|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	18.0720133396	27.2228688424	19.7440663112	18.9824288776	0	0
+PWY0-1296: purine ribonucleosides degradation|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	12.7055306428	11.5178920359	13.1444526612	10.0743352546	6.7509796534	0
+PWY0-1296: purine ribonucleosides degradation|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	19.7445951387	22.0730204624	37.9996327452	43.1931740956	3.8639876352	0
+PWY0-1296: purine ribonucleosides degradation|unclassified	0	0	0	0	239.3163257426	252.4294594773	283.9367798512	246.6373587060	12.9886600850	15.8146304198
+PWY0-1297: superpathway of purine deoxyribonucleosides degradation	0	0	0	0	113.6221021118	163.1696876327	197.6439416541	176.4055710990	0	10.2162827557
+PWY0-1297: superpathway of purine deoxyribonucleosides degradation|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	0	7.8235146191	11.0517990676	0	0
+PWY0-1297: superpathway of purine deoxyribonucleosides degradation|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	6.8630177541	0	7.2548481393	4.7118455270	0	0
+PWY0-1297: superpathway of purine deoxyribonucleosides degradation|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	14.9132362014	11.6073797424	28.0515534691	32.2762738159	0	0
+PWY0-1297: superpathway of purine deoxyribonucleosides degradation|unclassified	0	0	0	0	107.8550657639	151.9584001345	140.8936124233	117.0063627030	0	0
+PWY0-1298: superpathway of pyrimidine deoxyribonucleosides degradation	0	0	0	0	62.7541618382	83.3665152523	156.8869024320	172.3840878506	9.5564819738	9.6925255918
+PWY0-1298: superpathway of pyrimidine deoxyribonucleosides degradation|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	0	7.2254056558	2.9742382562	0	0
+PWY0-1298: superpathway of pyrimidine deoxyribonucleosides degradation|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	0	0	29.3912374185	36.3196513336	0	0
+PWY0-1298: superpathway of pyrimidine deoxyribonucleosides degradation|unclassified	0	0	0	0	49.2726174615	78.2398360162	82.3294716265	81.4385226659	0	0
+PWY0-1319: CDP-diacylglycerol biosynthesis II	0	0	0	0	87.4338787691	74.4862852520	143.5633644485	149.3820144609	5.4130525005	0
+PWY0-1319: CDP-diacylglycerol biosynthesis II|g__Shewanella.s__Shewanella_colwelliana	0	0	0	0	0	0	6.4811181080	0	0	0
+PWY0-1319: CDP-diacylglycerol biosynthesis II|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	9.4945079805	7.9476527614	11.2122786212	7.8128250110	0	0
+PWY0-1319: CDP-diacylglycerol biosynthesis II|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	4.0382880813	5.9822668518	6.7251323929	8.5109642448	0	0
+PWY0-1319: CDP-diacylglycerol biosynthesis II|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	14.0642278798	13.5621011270	41.1524445569	39.3593414481	0	0
+PWY0-1319: CDP-diacylglycerol biosynthesis II|unclassified	0	0	0	0	44.2042393256	31.9222939765	78.3489496586	81.7208194135	4.6771493175	0
+PWY0-1415: superpathway of heme b biosynthesis from uroporphyrinogen-III	0	0	0	0	41.8066467039	44.1554580755	113.2512075007	113.7493415804	0	0
+PWY0-1415: superpathway of heme b biosynthesis from uroporphyrinogen-III|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	9.3360694790	9.0188625098	5.8219299469	5.6085568335	0	0
+PWY0-1415: superpathway of heme b biosynthesis from uroporphyrinogen-III|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	0	0	6.9566113573	0	0
+PWY0-1415: superpathway of heme b biosynthesis from uroporphyrinogen-III|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	13.6574052655	8.3648886763	34.9518301130	23.6593862123	0	0
+PWY0-1477: ethanolamine utilization	0	0	0	0	64.4657159681	65.8590240924	91.9275651079	84.2135937724	0	0
+PWY0-1477: ethanolamine utilization|unclassified	0	0	0	0	60.9633908147	58.8430327092	88.1748610525	80.5826705857	0	0
+PWY0-1479: tRNA processing	0	0	0	0	90.0437340573	87.0182648993	179.8096037588	163.3853124683	0	0
+PWY0-1479: tRNA processing|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.1702986266	0	0	1.1631924104	0	0
+PWY0-1479: tRNA processing|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	11.6664931456	8.7741361490	14.1622990434	21.5991327064	0	0
+PWY0-1479: tRNA processing|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	10.2222856428	15.8394933186	40.9324225411	34.4712193931	0	0
+PWY0-1479: tRNA processing|unclassified	0	0	0	0	45.7403113737	28.6139622968	89.1895991419	53.2345897636	0	0
+PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing)	0	0	0	0	165.1460227859	150.8681891041	308.9881767013	319.4486369157	27.3664411590	15.8066748269
+PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	12.7527487402	10.7991401022	11.0005063344	6.6049314990	0	0
+PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	3.3670853295	4.9825186699	10.6201539679	8.8381070679	0	0
+PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	43.9969168227	44.0631101802	83.4242095446	85.0255034524	5.4282267793	0
+PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing)|unclassified	0	0	0	0	99.2284926696	76.8784827697	185.4504383992	199.4680096035	21.9216805111	12.3255335064
+PWY0-162: superpathway of pyrimidine ribonucleotides de novo biosynthesis	0	0	0	0	315.0166025507	300.9435265295	267.9359304834	250.7718031876	0	0
+PWY0-162: superpathway of pyrimidine ribonucleotides de novo biosynthesis|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.1504984275	0	0	0	0	0
+PWY0-162: superpathway of pyrimidine ribonucleotides de novo biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	0	4.6878358468	0	0	0
+PWY0-162: superpathway of pyrimidine ribonucleotides de novo biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	12.1390837331	0	11.2668456700	11.3759913961	0	0
+PWY0-162: superpathway of pyrimidine ribonucleotides de novo biosynthesis|unclassified	0	0	0	0	265.3160312372	254.9286461786	185.9946075480	179.8091780342	0	0
+PWY0-301: L-ascorbate degradation I (bacterial, anaerobic)	0	0	0	0	19.5641331036	15.9804624696	67.3352613874	84.3109185487	0	0
+PWY0-301: L-ascorbate degradation I (bacterial, anaerobic)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	0	0	11.7641566687	6.3866185136	0	0
+PWY0-301: L-ascorbate degradation I (bacterial, anaerobic)|unclassified	0	0	0	0	17.3584330166	14.7428580954	27.2357648721	55.2842986647	0	0
+PWY0-42: 2-methylcitrate cycle I	0	0	0	0	0	0	5.4432839738	0	0	0
+PWY0-42: 2-methylcitrate cycle I|unclassified	0	0	0	0	0	0	5.4241280875	0	0	0
+PWY0-845: superpathway of pyridoxal 5'-phosphate biosynthesis and salvage	0	0	0	0	0	30.0030068348	32.2345301124	37.6577835165	0	0
+PWY0-845: superpathway of pyridoxal 5'-phosphate biosynthesis and salvage|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	2.2444893939	0	3.2642877690	0	0
+PWY0-845: superpathway of pyridoxal 5'-phosphate biosynthesis and salvage|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	4.8878795652	0	8.4541247104	0	0
+PWY0-845: superpathway of pyridoxal 5'-phosphate biosynthesis and salvage|unclassified	0	0	0	0	0	0	24.9035133155	0	0	0
+PWY0-862: (5Z)-dodecenoate biosynthesis I	0	0	0	0	241.4815363780	261.2987800555	361.2596970509	299.4938119418	0	6.2758374026
+PWY0-862: (5Z)-dodecenoate biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.7056896368	0	2.0839734916	0	0	0
+PWY0-862: (5Z)-dodecenoate biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	7.0617771355	0	5.5611171877	5.3566319271	0	0
+PWY0-862: (5Z)-dodecenoate biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	30.6881371515	35.2738676512	56.5080381467	45.7578611512	0	0
+PWY0-862: (5Z)-dodecenoate biosynthesis I|unclassified	0	0	0	0	134.0937718472	142.8426932660	214.8818337112	191.9650424761	0	5.2908557458
+PWY1ZNC-1: assimilatory sulfate reduction IV	0	0	0	0	131.4491688968	98.0073666161	183.8398562056	193.7361884437	6.2364134928	0
+PWY1ZNC-1: assimilatory sulfate reduction IV|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	2.1022572931	3.8256539829	5.9618441971	7.3987298847	0	0
+PWY1ZNC-1: assimilatory sulfate reduction IV|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	6.7187487760	7.3770803370	12.5427824429	13.9272614112	0	0
+PWY1ZNC-1: assimilatory sulfate reduction IV|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	23.1097281404	10.4510285218	44.1639029043	28.5242508841	0	0
+PWY1ZNC-1: assimilatory sulfate reduction IV|unclassified	0	0	0	0	74.6844229202	46.3951337064	88.8587069234	98.1076120376	5.6113752964	0
+PWY4FS-7: phosphatidylglycerol biosynthesis I (plastidic)	0	0	0	0	84.5787863774	69.2341868881	124.9763231984	133.6979919075	6.4791808801	0
+PWY4FS-7: phosphatidylglycerol biosynthesis I (plastidic)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	8.1206648365	5.2691854427	6.6224264689	0	0
+PWY4FS-7: phosphatidylglycerol biosynthesis I (plastidic)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	5.3520361985	7.2672363566	6.8964911535	6.2020917794	0	0
+PWY4FS-7: phosphatidylglycerol biosynthesis I (plastidic)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	14.2045975464	9.3442925215	35.1214278849	35.6623610067	0	0
+PWY4FS-7: phosphatidylglycerol biosynthesis I (plastidic)|unclassified	0	0	0	0	40.8083141260	30.8749132596	63.7887758168	73.7967805756	5.6354222278	0
+PWY4FS-8: phosphatidylglycerol biosynthesis II (non-plastidic)	0	0	0	0	84.5787863774	69.2341868881	124.9763231984	133.6979919075	6.4791808801	0
+PWY4FS-8: phosphatidylglycerol biosynthesis II (non-plastidic)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	8.1206648365	5.2691854427	6.6224264689	0	0
+PWY4FS-8: phosphatidylglycerol biosynthesis II (non-plastidic)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	5.3520361985	7.2672363566	6.8964911535	6.2020917794	0	0
+PWY4FS-8: phosphatidylglycerol biosynthesis II (non-plastidic)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	14.2045975464	9.3442925215	35.1214278849	35.6623610067	0	0
+PWY4FS-8: phosphatidylglycerol biosynthesis II (non-plastidic)|unclassified	0	0	0	0	40.8083141260	30.8749132596	63.7887758168	73.7967805756	5.6354222278	0
+PWY66-389: phytol degradation	0	0	0	0	102.4129242839	125.2504634416	240.1803865267	225.8109516934	6.0032621562	0
+PWY66-389: phytol degradation|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	1.3121646541	4.3219650225	8.5421415335	5.9105124949	0	0
+PWY66-389: phytol degradation|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	4.5756786583	4.1592436091	10.8320959113	8.0445490007	0	0
+PWY66-389: phytol degradation|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	17.9712227585	17.3975947222	29.4658095833	27.3435507030	0	0
+PWY66-389: phytol degradation|unclassified	0	0	0	0	54.4957833645	76.4907798384	114.0800981094	111.2885526141	0	0
+PWY66-409: superpathway of purine nucleotide salvage	0	0	0	0	198.8010194419	213.3615720374	305.7665331745	274.1077330684	0	0
+PWY66-409: superpathway of purine nucleotide salvage|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	9.9570849384	0	9.9288543228	5.7396463711	0	0
+PWY66-409: superpathway of purine nucleotide salvage|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	0	14.3023371223	19.3402709686	31.5911602880	0	0
+PWY66-409: superpathway of purine nucleotide salvage|unclassified	0	0	0	0	101.7878266215	123.4663725508	217.0135694875	183.3592759025	0	0
+PWY66-429: fatty acid biosynthesis initiation (mitochondria)	0	0	0	0	889.3964676906	896.5720944619	769.9443322671	737.8209990848	0	5.8488837960
+PWY66-429: fatty acid biosynthesis initiation (mitochondria)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	1.9583443830	2.4942800477	5.7881051611	8.2554233629	0	0
+PWY66-429: fatty acid biosynthesis initiation (mitochondria)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	2.2214508851	2.2620169651	1.1927129243	8.6213568519	0	0
+PWY66-429: fatty acid biosynthesis initiation (mitochondria)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	17.3217096965	18.6461721752	43.3252255585	44.9745874730	0	0
+PWY66-429: fatty acid biosynthesis initiation (mitochondria)|unclassified	0	0	0	0	813.3569899089	812.3718061475	643.5075195244	612.2611561857	0	5.8488837960
+PYRIDNUCSYN-PWY: NAD de novo biosynthesis I (from aspartate)	0	0	0	0	74.9410262063	77.1668925691	100.5676661414	104.5663276901	0	0
+PYRIDNUCSYN-PWY: NAD de novo biosynthesis I (from aspartate)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	2.5914270657	8.2082230761	0	0	0	0
+PYRIDNUCSYN-PWY: NAD de novo biosynthesis I (from aspartate)|unclassified	0	0	0	0	45.2436637991	49.5660187391	49.9245215632	61.8202658743	0	0
+PYRIDOXSYN-PWY: pyridoxal 5'-phosphate biosynthesis I	0	0	0	0	110.4885682234	115.2992068107	147.3114208145	147.2950812661	0	0
+PYRIDOXSYN-PWY: pyridoxal 5'-phosphate biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	6.4750421178	4.6701734954	1.7310653386	2.6650823487	0	0
+PYRIDOXSYN-PWY: pyridoxal 5'-phosphate biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	2.2404053192	4.0960449053	17.1228099702	8.0688933967	0	0
+PYRIDOXSYN-PWY: pyridoxal 5'-phosphate biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	12.4924415026	11.2929407968	20.5171576162	13.4258216551	0	0
+PYRIDOXSYN-PWY: pyridoxal 5'-phosphate biosynthesis I|unclassified	0	0	0	0	66.6019547148	62.2291090423	61.1108430131	65.1222899039	0	0
+REDCITCYC: TCA cycle VI (Helicobacter)	0	0	0	0	0	8.5518550325	42.9771926539	19.8307854427	0	0
+REDCITCYC: TCA cycle VI (Helicobacter)|unclassified	0	0	0	0	0	8.3652283012	32.8665490983	19.0876952193	0	0
+RIBOSYN2-PWY: flavin biosynthesis I (bacteria and plants)	0	0	0	0	79.1650404351	65.5522294188	138.6177953646	120.1650425363	0	0
+RIBOSYN2-PWY: flavin biosynthesis I (bacteria and plants)|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	0	0	5.9636306955	0	0
+RIBOSYN2-PWY: flavin biosynthesis I (bacteria and plants)|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	5.5877339425	0	3.9233284759	4.5129420335	0	0
+RIBOSYN2-PWY: flavin biosynthesis I (bacteria and plants)|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	0	10.1951534491	30.9878127773	32.7641010730	0	0
+RIBOSYN2-PWY: flavin biosynthesis I (bacteria and plants)|unclassified	0	0	0	0	39.4505008158	27.6183499852	62.0139666595	46.1620566617	0	0
+SER-GLYSYN-PWY: superpathway of L-serine and glycine biosynthesis I	0	0	0	0	145.5114760275	165.8330965397	161.0765813914	164.2694996623	9.0767887035	8.6819176691
+SER-GLYSYN-PWY: superpathway of L-serine and glycine biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	4.1288143812	6.4578522591	1.8749774865	4.5127410964	0	0
+SER-GLYSYN-PWY: superpathway of L-serine and glycine biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	1.7673011360	3.2797718223	1.7644603538	0	0
+SER-GLYSYN-PWY: superpathway of L-serine and glycine biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	19.7122730189	24.8724393762	40.4929240733	45.2737349361	0	0
+SER-GLYSYN-PWY: superpathway of L-serine and glycine biosynthesis I|unclassified	0	0	0	0	106.6564190613	123.4819650007	99.0706409365	98.0793180798	0	0
+SO4ASSIM-PWY: assimilatory sulfate reduction I	0	0	0	0	236.5957702874	222.2428953121	239.2304127372	241.9658560408	8.0257916721	0
+SO4ASSIM-PWY: assimilatory sulfate reduction I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.4192162557	5.4385847477	8.5886029377	8.7491670115	0	0
+SO4ASSIM-PWY: assimilatory sulfate reduction I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	11.9497408792	17.4149188596	17.4582954158	22.5678483862	0	0
+SO4ASSIM-PWY: assimilatory sulfate reduction I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	34.8117359686	28.2807532036	59.3865733062	57.8728834986	0	0
+SO4ASSIM-PWY: assimilatory sulfate reduction I|unclassified	0	0	0	0	144.9071892532	120.6830592934	151.8171164275	164.0182931820	7.0195556843	0
+SULFATE-CYS-PWY: superpathway of sulfate assimilation and cysteine biosynthesis	0	0	0	0	134.1190974316	115.0139381275	166.6586951403	164.2144552375	0	0
+SULFATE-CYS-PWY: superpathway of sulfate assimilation and cysteine biosynthesis|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	3.2700810035	0	2.9984006987	5.9200577958	0	0
+SULFATE-CYS-PWY: superpathway of sulfate assimilation and cysteine biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	2.5867380371	5.1490827977	3.2757809343	0	0
+SULFATE-CYS-PWY: superpathway of sulfate assimilation and cysteine biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	18.9649579624	14.9212238644	37.9560276207	32.9902820966	0	0
+SULFATE-CYS-PWY: superpathway of sulfate assimilation and cysteine biosynthesis|unclassified	0	0	0	0	84.5012460707	64.6173290713	99.9440045694	97.8504064800	0	0
+TCA-GLYOX-BYPASS: superpathway of glyoxylate bypass and TCA	0	0	0	0	0	10.9694159663	48.7727530703	40.8276060869	0	0
+TCA-GLYOX-BYPASS: superpathway of glyoxylate bypass and TCA|unclassified	0	0	0	0	0	10.8754180229	47.6080524875	40.0090025775	0	0
+TCA: TCA cycle I (prokaryotic)	0	0	0	0	0	9.0267180047	41.6438141939	34.4845829724	0	0
+TCA: TCA cycle I (prokaryotic)|unclassified	0	0	0	0	0	9.0210194823	41.2632376135	34.2066196616	0	0
+THISYN-PWY: superpathway of thiamine diphosphate biosynthesis I	0	0	0	0	71.6109894585	81.2429231153	196.7597536637	178.3976021308	0	0
+THISYN-PWY: superpathway of thiamine diphosphate biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	6.4113443936	3.2343754807	5.6285497416	12.1232291914	0	0
+THISYN-PWY: superpathway of thiamine diphosphate biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	7.2096876192	7.4442278137	15.1242178618	13.3510734164	0	0
+THISYN-PWY: superpathway of thiamine diphosphate biosynthesis I|unclassified	0	0	0	0	34.6140575892	35.0328437745	67.6618259779	0	0	0
+THISYNARA-PWY: superpathway of thiamine diphosphate biosynthesis III (eukaryotes)	0	0	0	0	0	0	19.4691299210	0	0	0
+THISYNARA-PWY: superpathway of thiamine diphosphate biosynthesis III (eukaryotes)|unclassified	0	0	0	0	0	0	17.5453860993	0	0	0
+THRESYN-PWY: superpathway of L-threonine biosynthesis	0	0	0	0	139.6351939829	106.4788018439	219.9513467494	209.6387209916	8.7425544462	10.1144647246
+THRESYN-PWY: superpathway of L-threonine biosynthesis|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	8.8662002234	6.7663600952	4.3510616288	6.8788736970	0	0
+THRESYN-PWY: superpathway of L-threonine biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	11.5250842438	14.9351071575	15.2303932849	14.8317230168	0	0
+THRESYN-PWY: superpathway of L-threonine biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	19.0909198279	14.0972671458	48.4356366779	49.2750859722	0	0
+THRESYN-PWY: superpathway of L-threonine biosynthesis|unclassified	0	0	0	0	89.7270926568	65.1955673773	146.6473381328	133.7792123813	8.6416735706	8.0917949646
+TRNA-CHARGING-PWY: tRNA charging	0	0	0	0	1299.4104870272	1198.8810419958	1359.2494345597	1219.8056280029	0	0
+TRNA-CHARGING-PWY: tRNA charging|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	5.6219057188	3.9242052920	7.2300700502	5.9430994750	0	0
+TRNA-CHARGING-PWY: tRNA charging|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	6.6568732202	6.2792872986	10.8472497851	11.0869635019	0	0
+TRNA-CHARGING-PWY: tRNA charging|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	12.3224612250	13.5644694303	23.4294414790	21.2428558136	0	0
+TRNA-CHARGING-PWY: tRNA charging|unclassified	0	0	0	0	1243.8160160054	1132.5379047340	1266.1684670589	1080.9099246850	0	0
+TRPSYN-PWY: L-tryptophan biosynthesis	0	0	0	0	56.2352337696	46.7696933337	90.9058862905	70.3408301120	0	0
+TRPSYN-PWY: L-tryptophan biosynthesis|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	0	0	6.6038107853	0	0	0
+TRPSYN-PWY: L-tryptophan biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	0	0	7.2008040252	0	0	0
+TRPSYN-PWY: L-tryptophan biosynthesis|unclassified	0	0	0	0	39.3999879347	18.2060806869	65.5487950853	52.7459805670	0	0
+UDPNAGSYN-PWY: UDP-N-acetyl-D-glucosamine biosynthesis I	0	0	0	0	131.6025317063	104.5634202209	322.7882421506	320.2068878996	5.3584485241	0
+UDPNAGSYN-PWY: UDP-N-acetyl-D-glucosamine biosynthesis I|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	4.9759911212	4.2602340289	5.4898178326	7.0616234212	0	0
+UDPNAGSYN-PWY: UDP-N-acetyl-D-glucosamine biosynthesis I|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	7.0432153821	4.5244433403	6.5820931706	8.0245781365	0	0
+UDPNAGSYN-PWY: UDP-N-acetyl-D-glucosamine biosynthesis I|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	15.3772416115	17.2773089389	26.2658307998	31.2257322109	0	0
+UDPNAGSYN-PWY: UDP-N-acetyl-D-glucosamine biosynthesis I|unclassified	0	0	0	0	76.2614847973	54.2107551027	261.2839697189	259.4137389767	0	0
+VALSYN-PWY: L-valine biosynthesis	0	0	0	0	452.5549476171	429.7429826187	425.1829448781	427.6383114046	10.7963897825	12.0023384091
+VALSYN-PWY: L-valine biosynthesis|g__Aliivibrio.s__Aliivibrio_sifiae	0	0	0	0	7.2975451130	9.7305665106	0	0	0	0
+VALSYN-PWY: L-valine biosynthesis|g__Vibrio.s__Vibrio_cyclitrophicus	0	0	0	0	7.7020911648	9.3658810447	17.5231059795	9.5937949957	0	0
+VALSYN-PWY: L-valine biosynthesis|g__Vibrio.s__Vibrio_splendidus	0	0	0	0	13.4000104860	9.1673392426	19.8485866532	17.5723576185	1.1465972338	0
+VALSYN-PWY: L-valine biosynthesis|g__Vibrio.s__Vibrio_tasmaniensis	0	0	0	0	14.3354849178	11.7886376014	37.5636292764	40.2803638080	4.0842125735	7.0820650545
+VALSYN-PWY: L-valine biosynthesis|unclassified	0	0	0	0	351.6692583762	352.8314499861	336.3046172877	342.3485225556	0	0
